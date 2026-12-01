@@ -305,7 +305,7 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        The <a href="/distilling-style/">parent article</a> introduced the tools and showed the summary. This page digs into what the numbers actually mean. Every stat here comes from real prompt data extracted from Claude Code session logs on this machine using <code>uroboro prompt-profile --extract</code>.
+        The <a href="/distilling-style/">parent article</a> introduced the tools and showed the summary. This page digs into what the numbers mean. Every stat here comes from real prompt data extracted from Claude Code session logs on this machine using <code>uroboro prompt-profile --extract</code>.
       </p>
     </section>
 
@@ -316,7 +316,7 @@ description: What 1,106 prompts reveal about working with AI
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        A quarter of all prompts are ten words or fewer. The median prompt is 23 words. The average is 56 &mdash; pulled up by a long tail of detailed plans and code-heavy messages. The distribution is heavily front-loaded toward short.
+        A quarter of all prompts are ten words or fewer. The median prompt is 23 words. The average is 56, pulled up by a long tail of detailed plans and code-heavy messages. The distribution is heavily front-loaded toward short.
       </p>
 
       <div class="bar-chart">
@@ -397,7 +397,7 @@ description: What 1,106 prompts reveal about working with AI
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        41.5% of prompts are questions. 16.5% are imperative. The rest are contextual statements, continuations, and compound messages that defy clean classification. The gap between these numbers is wider than the parent article suggested &mdash; an earlier version of the classifier was more liberal with imperative detection.
+        41.5% of prompts are questions. 16.5% are imperative. The rest are contextual statements, continuations, and compound messages that defy clean classification. The gap between these numbers is wider than the parent article suggested. An earlier version of the classifier was more liberal with imperative detection.
       </p>
 
       <div class="split-grid" style="margin-bottom: var(--space-lg);">
@@ -442,7 +442,7 @@ description: What 1,106 prompts reveal about working with AI
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The 21% file path rate matters too. One in five prompts points at a specific location in the codebase. A file path compresses paragraphs of description into a few characters &mdash; instead of "the main routing configuration in the header component," just <code>src/components/layout/Header.tsx</code>. Direct reference over description.
+        The 21% file path rate matters too. One in five prompts points at a specific location in the codebase. A file path compresses paragraphs of description into a few characters. Instead of "the main routing configuration in the header component," just <code>src/components/layout/Header.tsx</code>. Direct reference over description.
       </p>
 
       <h3 style="font-size: 1.1rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
@@ -490,7 +490,7 @@ description: What 1,106 prompts reveal about working with AI
       <div class="insight-box">
         <div class="insight-label">Pattern</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          "Let's" and "we" dominate the imperative openers. Not "fix this" or "do that" &mdash; collaborative framing. The prompting style treats the AI as a pair programmer, not a subordinate. "Let's add routing" rather than "add routing." The distinction matters for how the model responds.
+          "Let's" and "we" dominate the imperative openers. Not "fix this" or "do that". Collaborative framing. The prompting style treats the AI as a pair programmer, not a subordinate. "Let's add routing" rather than "add routing." The distinction matters for how the model responds.
         </p>
       </div>
 
@@ -548,7 +548,7 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        "Can" leads because "can you..." is the most common way to frame a request as a question. "Great," appears because responses often start with acknowledgment before pivoting to a question &mdash; "great, now can we also handle the error case?" The "i" opener is mostly "is this..." or "i see the..." patterns.
+        "Can" leads because "can you..." is the most common way to frame a request as a question. "Great," appears because responses often start with acknowledgment before pivoting to a question: "great, now can we also handle the error case?" The "i" opener is mostly "is this..." or "i see the..." patterns.
       </p>
     </section>
 
@@ -559,7 +559,7 @@ description: What 1,106 prompts reveal about working with AI
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Not all sessions are equal. 45% of sessions are three prompts or fewer &mdash; surgical strikes. Open, direct, done. But ten sessions exceed thirty prompts, deep collaborative building sessions that can run for hours.
+        Not all sessions are equal. 45% of sessions are three prompts or fewer. Surgical strikes. Open, direct, done. But ten sessions exceed thirty prompts, deep collaborative building sessions that can run for hours.
       </p>
 
       <div class="bar-chart">
@@ -597,7 +597,7 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        This bimodal distribution tells a story about two modes of work. The short sessions are targeted fixes, quick questions, single-purpose tasks. The long sessions are feature builds, deep debugging, or architectural exploration. There's no dominant mode &mdash; both patterns serve different needs.
+        This bimodal distribution tells a story about two modes of work. The short sessions are targeted fixes, quick questions, single-purpose tasks. The long sessions are feature builds, deep debugging, or architectural exploration. There's no dominant mode. Both patterns serve different needs.
       </p>
 
       <h3 style="font-size: 1.1rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
@@ -605,7 +605,7 @@ description: What 1,106 prompts reveal about working with AI
       </h3>
 
       <p style="margin-bottom: var(--space-md)">
-        Within longer sessions, prompt length follows a distinct arc. Opening prompts average 58 words &mdash; enough context to set the stage. Mid-session (positions 3&ndash;6) prompts stretch to 73 words &mdash; this is where the detailed specification happens, where you describe exactly what you want after understanding the landscape. Late-session prompts (position 7+) contract back to 49 words &mdash; by then, context is established and terse corrections suffice.
+        Within longer sessions, prompt length follows a distinct arc. Opening prompts average 58 words, enough context to set the stage. Mid-session (positions 3&ndash;6) prompts stretch to 73 words. This is where the detailed specification happens, where you describe exactly what you want once you're oriented. Late-session prompts (position 7+) contract back to 49 words. By then, context is established and terse corrections suffice.
       </p>
 
       <div class="bar-chart">
@@ -673,11 +673,11 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        42% of first messages reference specific files. Sessions start with pointing, not describing. "Look at <code>internal/distill/git.go</code>" orients the model to a specific part of the codebase before anything else. This is higher than the overall 21% file-reference rate &mdash; first messages are twice as likely to include a file path, because the opener needs to establish scope that later messages can assume.
+        42% of first messages reference specific files. Sessions start with pointing, not describing. "Look at <code>internal/distill/git.go</code>" orients the model to a specific part of the codebase before anything else. This is higher than the overall 21% file-reference rate. First messages are twice as likely to include a file path, because the opener needs to establish scope that later messages can assume.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        40% of sessions start with a question. Not a command, not a plan &mdash; a question. "What does this function do?" or "Why is this failing?" The first instinct when opening a new AI session is frequently to understand something, not to build something.
+        40% of sessions start with a question. Not a command, not a plan. A question. "What does this function do?" or "Why is this failing?" The first instinct when opening a new AI session is frequently to understand something, not to build something.
       </p>
     </section>
 
@@ -719,7 +719,7 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        Two distinct work blocks. The morning plateau runs 08:00&ndash;13:00 with steady output around 100&ndash;117 prompts per hour. Then 14:00 spikes to 154 &mdash; the post-lunch peak. After 15:00, a gradual taper through the afternoon. A dead zone at 19:00&ndash;21:00 (dinner, unwinding), then a small late-night burst at 22:00&ndash;00:00.
+        Two distinct work blocks. The morning plateau runs 08:00&ndash;13:00 with steady output around 100&ndash;117 prompts per hour. Then 14:00 spikes to 154: the post-lunch peak. After 15:00, a gradual taper through the afternoon. A dead zone at 19:00&ndash;21:00 (dinner, unwinding), then a small late-night burst at 22:00&ndash;00:00.
       </p>
 
       <div class="bar-chart">
@@ -764,13 +764,13 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        Tuesday dominates. Friday is a secondary peak &mdash; wrapping up work before the weekend. Saturday drops to 37% of Tuesday's output. Sunday nearly vanishes. This is a workweek tool with an occasional weekend side-project session.
+        Tuesday dominates. Friday is a secondary peak, wrapping up work before the weekend. Saturday drops to 37% of Tuesday's output. Sunday nearly vanishes. This is a workweek tool with an occasional weekend side-project session.
       </p>
 
       <div class="insight-box">
         <div class="insight-label">Pattern</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          The 19:00&ndash;21:00 dead zone is the clearest signal. It's not a gradual fade &mdash; activity drops from 52 prompts at 17:00 to 4 at 19:00. Work stops. Then the 22:00 bump suggests a separate "night mode" session &mdash; personal projects, side experiments, the kind of work that happens after the day job ends and the house is quiet.
+          The 19:00&ndash;21:00 dead zone is the clearest signal. No gradual fade. Activity drops from 52 prompts at 17:00 to 4 at 19:00. Work stops. Then the 22:00 bump suggests a separate "night mode" session: personal projects, side experiments, the kind of work that happens after the day job ends and the house is quiet.
         </p>
       </div>
     </section>
@@ -811,11 +811,11 @@ description: What 1,106 prompts reveal about working with AI
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        Half the prompts go to one project &mdash; a work-related web application UI. The split between paid work (webapp-ui + rpa-api = 71%) and personal projects (qryzone + uroboro = 26%) is roughly 3:1. This is a tool that's primarily used for professional development, with personal projects filling the gaps.
+        Half the prompts go to one project, a work-related web application UI. The split between paid work (webapp-ui + rpa-api = 71%) and personal projects (qryzone + uroboro = 26%) is roughly 3:1. This is a tool that's primarily used for professional development, with personal projects filling the gaps.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The long tail of five projects with single-digit percentages represents experiments, one-off explorations, and projects that might grow or might not. They account for 39 prompts total &mdash; enough to start, not enough to establish.
+        The long tail of five projects with single-digit percentages represents experiments, one-off explorations, and projects that might grow or might not. They account for 39 prompts total. Enough to start, not enough to establish.
       </p>
     </section>
 
@@ -826,11 +826,11 @@ description: What 1,106 prompts reveal about working with AI
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        A note on classification accuracy. The prompt-profile tool uses heuristic detection &mdash; first-word matching against verb lists and phrase patterns. It's not perfect. "Can you fix this?" registers as both imperative (via "can you") and question (via "can" + "?"). "Great, now add routing" starts with "great," which isn't an imperative verb, so it misses the imperative classification despite clearly being a directive.
+        A note on classification accuracy. The prompt-profile tool uses heuristic detection: first-word matching against verb lists and phrase patterns. It's not perfect. "Can you fix this?" registers as both imperative (via "can you") and question (via "can" + "?"). "Great, now add routing" starts with "great," which isn't an imperative verb, so it misses the imperative classification despite clearly being a directive.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The parent article showed 50.7% imperative. This page shows 16.5%. The tool's classification logic was tightened between those measurements &mdash; the earlier version was more generous with what counted as imperative. Neither number is wrong. The 42% that falls into "other" in the current version is mostly compound messages, continuations, and acknowledgments-with-direction that resist binary classification.
+        The parent article showed 50.7% imperative. This page shows 16.5%. The tool's classification logic was tightened between those measurements. The earlier version was more generous with what counted as imperative. Neither number is wrong. The 42% that falls into "other" in the current version is mostly compound messages, continuations, and acknowledgments-with-direction that resist binary classification.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

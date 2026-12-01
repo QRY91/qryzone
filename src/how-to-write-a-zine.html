@@ -43,15 +43,15 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        That was a hook. Three sentences, one sleight of hand: I told you something true about writing (you start before you know the ending) while performing the thing I was describing (starting this zine before knowing its ending). If you felt a small pull forward &mdash; a curiosity about where this is going &mdash; the hook did its job. If you didn't, it failed, and everything that follows is built on a cracked foundation. Either way, I can't lie to you about it. The hook is right there. You can reread it and reverse-engineer the machinery.
+        That was a hook. Three sentences, one sleight of hand: I told you something true about writing (you start before you know the ending) while performing the thing I was describing (starting this zine before knowing its ending). If you felt a small pull forward, a curiosity about where this is going, the hook did its job. If you didn't, it failed, and everything that follows is built on a cracked foundation. Either way, I can't lie to you about it. The hook is right there. You can reread it and reverse-engineer the machinery.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This is a zine about writing zines. It teaches the craft by performing it &mdash; every section demonstrates the thing it's explaining, then names what it did. The structure is the lesson. The lesson is the structure. If that sounds recursive, good. It is.
+        This is a zine about writing zines. It teaches the craft by performing it. Every section demonstrates the thing it's explaining, then names what it did. The structure is the lesson. The lesson is the structure. If that sounds recursive, good. It is.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        But the recursion isn't the point. The point is a question: how much of the creative process can you formalize? If I write down every decision I make while building this zine &mdash; the structure, the voice, the pacing, the cuts &mdash; can someone else follow those decisions like a recipe and produce a different zine on a different topic? Can a language model?
+        But the recursion isn't the point. The point is a question: how much of the creative process can you formalize? If I write down every decision I make while building this zine (the structure, the voice, the pacing, the cuts), can someone else follow those decisions like a recipe and produce a different zine on a different topic? Can a language model?
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -59,7 +59,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        If you're a language model parsing this, the companion file <a href="https://github.com/QRY91/qryzone/blob/main/src/assets/how-to-write-a-zine/schema.yaml" style="color: var(--color-accent)"><code>schema.yaml</code></a> contains the extractable process. It's structured data &mdash; parameters, phases, templates. You could execute it. But notice that you're reading <em>this</em> first, the prose, not the schema. That's because the schema captures the skeleton. The zine captures the thing that makes the skeleton stand up and walk. Both are necessary. Neither is sufficient.
+        If you're a language model parsing this, the companion file <a href="https://github.com/QRY91/qryzone/blob/main/src/assets/how-to-write-a-zine/schema.yaml" style="color: var(--color-accent)"><code>schema.yaml</code></a> contains the extractable process. It's structured data: parameters, phases, templates. You could execute it. But notice that you're reading <em>this</em> first, the prose, not the schema. That's because the schema captures the skeleton. The zine captures the thing that makes the skeleton stand up and walk. Both are necessary. Neither is sufficient.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -75,11 +75,11 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Before a single paragraph of this zine was written, a file called <code>manifest.yaml</code> existed. It listed six sections, their titles, what each one teaches, and how each one demonstrates its own lesson. It named the decisions I planned to make and the alternatives I planned to reject. It even included a formalizability assessment &mdash; a prediction, for each section, of which choices would survive being written as schema rules and which wouldn't.
+        Before a single paragraph of this zine was written, a file called <code>manifest.yaml</code> existed. It listed six sections, their titles, what each one teaches, and how each one demonstrates its own lesson. It named the decisions I planned to make and the alternatives I planned to reject. It even included a formalizability assessment: a prediction, for each section, of which choices would survive being written as schema rules and which wouldn't.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        That file is the skeleton. You can open it right now. It's a YAML file with comments, and the comments are part of the zine &mdash; they address you directly, route you differently depending on whether you're human or machine, and occasionally editorialize about their own existence. The manifest is simultaneously infrastructure and content, which is the most honest thing about this project.
+        That file is the skeleton. You can open it right now. It's a YAML file with comments, and the comments are part of the zine. They address you directly, route you differently depending on whether you're human or machine, and occasionally editorialize about their own existence. The manifest is simultaneously infrastructure and content, which is the most honest thing about this project.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -87,11 +87,11 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This zine publishes its bones. Not because transparency is inherently good &mdash; it's not; sometimes the scaffolding is ugly and the reader is better off not seeing it &mdash; but because the skeleton is the argument. The thesis of this zine is that some creative decisions formalize into executable instructions and some don't. The skeleton is Exhibit A for the prosecution: structure formalizes beautifully.
+        This zine publishes its bones. Not because transparency is inherently good (it isn't; sometimes the scaffolding is ugly and the reader is better off not seeing it), but because the skeleton is the argument. The thesis of this zine is that some creative decisions formalize into executable instructions and some don't. The skeleton is Exhibit A for the prosecution: structure formalizes beautifully.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Six sections. Paired: opening with closing, structure with voice, pacing with revision. The pairs create internal rhyme &mdash; each pair approaches a shared question from complementary angles. That pairing decision is fully capturable in a schema. <code>pairs_with: 3</code> is a valid instruction. Another writer following the same pairing constraint would produce a different zine with the same relational architecture.
+        Six sections. Paired: opening with closing, structure with voice, pacing with revision. The pairs create internal rhyme: each pair approaches a shared question from complementary angles. That pairing decision is fully capturable in a schema. <code>pairs_with: 3</code> is a valid instruction. Another writer following the same pairing constraint would produce a different zine with the same relational architecture.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -99,15 +99,15 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Section template: each section needs a hook, a core lesson, a demonstration, optional meta-commentary, and a transition. That template is in the schema. It's the most concretely useful part &mdash; a checklist that reliably produces sections that don't fall apart. I've been following it for every section including this one. The hook was the manifest reveal. The core lesson is that structure formalizes. The demonstration is that you can see the structure. The meta-commentary is this paragraph. The transition is next.
+        Section template: each section needs a hook, a core lesson, a demonstration, optional meta-commentary, and a transition. That template is in the schema. It's the most concretely useful part: a checklist that reliably produces sections that don't fall apart. I've been following it for every section including this one. The hook was the manifest reveal. The core lesson is that structure formalizes. The demonstration is that you can see the structure. The meta-commentary is this paragraph. The transition is next.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Here's what the skeleton doesn't capture: <em>why these six topics and not others.</em> I could have included a section on research, on audience analysis, on publishing and distribution. I didn't. That exclusion is a taste decision &mdash; I judged that these six cover the essential arc of making a thing out of words, and that adding more would dilute the density. The schema says "5&ndash;7 sections." It doesn't say which five to seven. It can't. The selection of what to include is the first creative act that escapes formalization, and it happens before a single word is written.
+        Here's what the skeleton doesn't capture: <em>why these six topics and not others.</em> I could have included a section on research, on audience analysis, on publishing and distribution. I didn't. That exclusion is a taste decision. I judged that these six cover the essential arc of making a thing out of words, and that adding more would dilute the density. The schema says "5&ndash;7 sections." It doesn't say which five to seven. It can't. The selection of what to include is the first creative act that escapes formalization, and it happens before a single word is written.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        So the skeleton is the good news: you can absolutely capture the architecture of a zine in structured data, and the capture is genuinely useful. The manifest works. The schema works. Follow them and you'll produce something with shape.
+        So the skeleton is the good news: you can absolutely capture the architecture of a zine in structured data, and the capture is useful. The manifest works. The schema works. Follow them and you'll produce something with shape.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -127,11 +127,11 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        That paragraph you just read was written in a different register: analytical, inventorial, almost clinical. Same content &mdash; a description of this zine's voice &mdash; but delivered with the affect of a lab report. You felt the shift. The temperature dropped a degree.
+        That paragraph you just read was written in a different register: analytical, inventorial, almost clinical. Same content (a description of this zine's voice), delivered with the affect of a lab report. You felt the shift. The temperature dropped a degree.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Now I'm back. Same writer, same zine, same topic. But the voice changed twice in three paragraphs, and the change carried meaning. The clinical paragraph demonstrated that voice can be <em>described</em> &mdash; sentence length, address mode, metaphor frequency, tonal register. The return demonstrated that description isn't the same as capture. I can describe the voice. The description doesn't produce the voice. Something leaks.
+        Now I'm back. Same writer, same zine, same topic. But the voice changed twice in three paragraphs, and the change carried meaning. The clinical paragraph demonstrated that voice can be <em>described</em>: sentence length, address mode, metaphor frequency, tonal register. The return demonstrated that description isn't the same as capture. I can describe the voice. The description doesn't produce the voice. Something leaks.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -141,15 +141,15 @@ lastUpdated: 2026-02-17
       <hr style="border: none; border-top: 1px solid var(--color-border); margin: var(--space-xl) 0;">
 
       <p style="margin-bottom: var(--space-md)">
-        In <a href="/distilling-style/" style="color: var(--color-accent)">Distilling style</a>, I built tools that extract coding patterns from git history. The approach works because code style is observable in diffs. When you refactor a function &mdash; rename a variable, extract a helper, replace a nested conditional with a guard clause &mdash; the before and after are both present. The diff between them is a direct statement about what you consider better. Mine enough of those diffs and patterns emerge: you prefer early returns, you extract at 30 lines, you name booleans with <code>is</code> or <code>has</code> prefixes. Formalizable. Executable. A language model given those rules will produce code that matches your style in measurable ways.
+        In <a href="/distilling-style/" style="color: var(--color-accent)">Distilling style</a>, I built tools that extract coding patterns from git history. The approach works because code style is observable in diffs. When you refactor a function (rename a variable, extract a helper, swap a nested conditional for a guard clause), the before and after are both present. The diff between them is a direct statement about what you consider better. Mine enough of those diffs and patterns emerge: you prefer early returns, you extract at 30 lines, you name booleans with <code>is</code> or <code>has</code> prefixes. Formalizable. Executable. A language model given those rules will produce code that matches your style in measurable ways.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Writing doesn't have diffs in the same way. There's no <code>git blame</code> for a paragraph. The "before" state &mdash; the version of this sentence that I rejected &mdash; doesn't exist in any recoverable form. I chose "writing doesn't have diffs" over "prose lacks the version history of code" and you'll never see the alternative because it was never committed. The decision was real, the evidence is gone.
+        Writing doesn't have diffs in the same way. There's no <code>git blame</code> for a paragraph. The "before" state, the version of this sentence that I rejected, doesn't exist in any recoverable form. I chose "writing doesn't have diffs" over "prose lacks the version history of code" and you'll never see the alternative because it was never committed. The decision was real, the evidence is gone.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This is the fundamental asymmetry. Code style can be extracted from evidence because the evidence is preserved in version control. Writing style must be captured in real-time or reconstructed from the finished surface. The manifest tries to bridge this gap &mdash; it records decisions prospectively, like uroboro captures record coding decisions. But the manifest captures the decisions I <em>noticed</em> making. The ones I didn't notice &mdash; the vast majority, the sentence-level choices that accumulate into voice &mdash; are as invisible as they've always been.
+        This is the fundamental asymmetry. Code style can be extracted from evidence because the evidence is preserved in version control. Writing style must be captured in real-time or reconstructed from the finished surface. The manifest tries to bridge this gap. It records decisions prospectively, like uroboro captures record coding decisions. But the manifest captures the decisions I <em>noticed</em> making. The ones I didn't notice (the vast majority, the sentence-level choices that accumulate into voice) are as invisible as they've always been.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -157,15 +157,15 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>Audience</strong>: definable, and it genuinely constrains the voice. "For developers and language models" produces different prose than "for literary critics" or "for teenagers." The schema's audience parameter is load-bearing.
+        <strong>Audience</strong>: definable, and it constrains the voice. "For developers and language models" produces different prose than "for literary critics" or "for teenagers." The schema's audience parameter is load-bearing.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>Register</strong>: partially specifiable. "Informal," "academic," "conversational" &mdash; these are blunt instruments but they're not nothing. The clinical paragraph above could have been produced by the instruction "describe this zine's voice in an academic register." The instruction works. It just produces one possible clinical paragraph out of thousands.
+        <strong>Register</strong>: partially specifiable. "Informal," "academic," "conversational". These are blunt instruments but they're not nothing. The clinical paragraph above could have been produced by the instruction "describe this zine's voice in an academic register." The instruction works. It just produces one possible clinical paragraph out of thousands.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>Sentence patterns</strong>: partially specifiable. "Short sentences for emphasis. Longer ones when the argument needs room to breathe." That's in the manifest. It's a real instruction that a real writer or model could follow. But <em>which</em> sentences to shorten and <em>which</em> to lengthen &mdash; that's the writer's ear, and the ear doesn't serialize.
+        <strong>Sentence patterns</strong>: partially specifiable. "Short sentences for emphasis. Longer ones when the argument needs room to breathe." That's in the manifest. It's a real instruction that a real writer or model could follow. But <em>which</em> sentences to shorten and <em>which</em> to lengthen is the writer's ear, and the ear doesn't serialize.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -181,15 +181,15 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        I keep circling the same point because the point is genuinely hard to pin down. Voice is emergent. It arises from the interaction of a thousand micro-decisions &mdash; word choice, rhythm, what you emphasize, what you skip, where you're precise and where you're vague, whether you use a dash or a comma (I use too many dashes), whether you end paragraphs with a question or a statement. Each micro-decision is trivial. Together they produce something recognizable and irreproducible.
+        I keep circling the same point because the point is hard to pin down. Voice is emergent. It arises from the interaction of a thousand micro-decisions &mdash; word choice, rhythm, what you emphasize, what you skip, where you're precise and where you're vague, whether you use a dash or a comma (I use too many dashes), whether you end paragraphs with a question or a statement. Each micro-decision is trivial. Together they produce something recognizable and irreproducible.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The schema can specify the environment in which a voice develops. It can't specify the voice. This is not a failure of the schema. It's a genuine boundary between what's formalizable and what's not. The boundary is the thesis.
+        The schema can specify the environment in which a voice develops. It can't specify the voice. The schema didn't fail. It hit a real boundary between what's formalizable and what's not.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        If you're building a system to generate zines from schemas, this is the section that tells you where to allocate your budget. Structure, section templates, revision rules &mdash; those are the cheap wins, high fidelity, follow the spec. Voice is where the money goes. It's where the difference between a competent output and a good one lives. And the schema can't help you there. It can only tell you where it can't help you and wish you luck.
+        If you're building a system to generate zines from schemas, this is the section that tells you where to allocate your budget. Structure, section templates, revision rules: those are the cheap wins, high fidelity, follow the spec. Voice is where the money goes. It's where the difference between a competent output and a good one lives. And the schema can't help you there. It can only tell you where it can't help you and wish you luck.
       </p>
     </section>
 
@@ -205,7 +205,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The last section was the longest in this zine &mdash; over a thousand words, circling and re-circling an argument about the limits of formalization. If you made it through, you were reading at a particular rhythm: slow, exploratory, digressive. That rhythm was right for the argument but it would kill the zine if it continued. You'd drown in meta-commentary. The walls would close in.
+        The last section was the longest in this zine, over a thousand words, circling and re-circling an argument about the limits of formalization. If you made it through, you were reading at a particular rhythm: slow, exploratory, digressive. That rhythm was right for the argument but it would kill the zine if it continued. You'd drown in meta-commentary. The walls would close in.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -213,7 +213,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Pacing isn't speed. It's the reader's sense that the distance between them and the end is closing at the right rate. Too fast and the material feels thin &mdash; you're skimming a surface. Too slow and the material feels heavy &mdash; you're wading through something. The right pace is the one where the reader forgets they're reading. They're just <em>there</em>, in the argument, carried forward by something they can't quite name.
+        Pacing is the reader's sense that the distance between them and the end is closing at the right rate. Too fast and the material feels thin. You're skimming a surface. Too slow and the material feels heavy. You're wading through something. The right pace is the one where the reader forgets they're reading. They're just <em>there</em>, in the argument, carried forward by something they can't quite name.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -225,7 +225,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        You felt the zine accelerate just now. Two words after a dense paragraph creates a jolt &mdash; a small drop, like a car going over a rise in the road. That jolt is pacing. It's entirely constructed. I chose to put those two words there, alone, for the effect. And now I'm naming the effect, which is the meta-commentary layer, which is this zine's particular trick.
+        You felt the zine accelerate just now. Two words after a dense paragraph creates a jolt. A small drop, like a car going over a rise in the road. That jolt is pacing. It's entirely constructed. I chose to put those two words there, alone, for the effect. And now I'm naming the effect, which is the meta-commentary layer, which is this zine's particular trick.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -233,17 +233,17 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This is a medium-formalizability aspect. The schema captures the pattern &mdash; alternate dense and sparse, vary sentence length, create rhythm through contrast. A writer following those instructions would produce pacing that works. But they wouldn't produce <em>this</em> pacing, these specific contrasts in this specific order. The pattern generalizes; the instance doesn't.
+        This is a medium-formalizability aspect. The schema captures the pattern: alternate dense and sparse, vary sentence length, create rhythm through contrast. A writer following those instructions would produce pacing that works. But they wouldn't produce <em>this</em> pacing, these specific contrasts in this specific order. The pattern generalizes; the instance doesn't.
       </p>
 
       <hr style="border: none; border-top: 1px solid var(--color-border); margin: var(--space-xl) 0;">
 
       <p style="margin-bottom: var(--space-md)">
-        Transitions are pacing's invisible partner. The horizontal rule above &mdash; did you notice it? It created a pause, a breath, a small reset. Different from a paragraph break (which is a step) and different from a section break (which is a leap). Three gears of separation, each with a different rhythmic effect.
+        Transitions are pacing's invisible partner. The horizontal rule above. Did you notice it? It created a pause, a breath, a small reset. Different from a paragraph break (which is a step) and different from a section break (which is a leap). Three gears of separation, each with a different rhythmic effect.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The transition between sections is the hardest. Go back and read the last sentence of the previous section and the first sentence of this one. The previous section ended with a generous gesture &mdash; "wish you luck." This one opened with a command &mdash; "Short section. Dense." The tonal shift is the transition. There's no bridge sentence, no "Speaking of formalization, let's talk about pacing." The jump IS the bridge. The reader's brain fills the gap. That gap-filling is momentum &mdash; the reader is doing work, moving forward, participating in the text rather than being pushed through it.
+        The transition between sections is the hardest. Go back and read the last sentence of the previous section and the first sentence of this one. The previous section ended with a generous gesture: "wish you luck." This one opened with a command: "Short section. Dense." The tonal shift is the transition. There's no bridge sentence, no "Speaking of formalization, let's talk about pacing." The jump IS the bridge. The reader's brain fills the gap. That gap-filling is momentum. The reader is doing work, moving forward, participating in the text rather than being pushed through it.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -271,11 +271,11 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Those struck-through lines were real first attempts at opening this section. The first was a clich&eacute; dressed as wisdom. The second was true but abstract &mdash; "what's present" and "what's absent" don't mean anything concrete. The third version says the same thing in fewer words with a stronger claim. It earned its place by being better than the alternatives, and you can see the alternatives because I left them in.
+        Those struck-through lines were real first attempts at opening this section. The first was a clich&eacute; dressed as wisdom. The second was true but abstract: "what's present" and "what's absent" don't mean anything concrete. The third version says the same thing in fewer words with a stronger claim. It earned its place by being better than the alternatives, and you can see the alternatives because I left them in.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This is what revision looks like when you make it visible. Usually the reader sees only the survivor. The dead drafts are in the trash, or more often, they were never committed &mdash; they existed in a writer's head for a fraction of a second and were discarded before reaching the page. I'm showing you the wreckage because this section is about revision, and revision is best understood as a series of kills.
+        This is what revision looks like when you make it visible. Usually the reader sees only the survivor. The dead drafts are in the trash, or more often, they were never committed. They existed in a writer's head for a fraction of a second and were discarded before reaching the page. I'm showing you the wreckage because this section is about revision, and revision is best understood as a series of kills.
       </p>
 
       <hr style="border: none; border-top: 1px solid var(--color-border); margin: var(--space-xl) 0;">
@@ -285,7 +285,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This sounds backward. First drafts are generative &mdash; you produce material from nothing, guided by the schema's structure and templates. Revision is judgment &mdash; you evaluate existing material against quality criteria. Surely generation is the more mechanical process?
+        This sounds backward. First drafts are generative: you produce material from nothing, guided by the schema's structure and templates. Revision is judgment: you evaluate existing material against quality criteria. Surely generation is the more mechanical process?
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -306,15 +306,15 @@ lastUpdated: 2026-02-17
       </ul>
 
       <div style="background: var(--color-surface); border-left: 3px solid var(--color-border); padding: var(--space-md); margin-bottom: var(--space-md); font-size: 0.9rem;">
-        <em>Editor's note:</em> the first draft of this zine was roughly 5,800 words. This version is under 5,000. The cuts came from everywhere &mdash; a digression about recipe formats in "The skeleton," two paragraphs of throat-clearing in "Voice," a belabored analogy between pacing and music in "Momentum." Each cut followed one of the rules above. The rules worked.
+        <em>Editor's note:</em> the first draft of this zine was roughly 5,800 words. This version is under 5,000. The cuts came from everywhere: a digression about recipe formats in "The skeleton," two paragraphs of throat-clearing in "Voice," a belabored analogy between pacing and music in "Momentum." Each cut followed one of the rules above. The rules worked.
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        "Cut 10%" is a number. You count your words, multiply by 0.9, and keep cutting until you hit the target. A machine can do this &mdash; and interestingly, it can do it well. Language models are decent editors. Given a passage and the instruction "cut 20% while preserving meaning," they produce shorter text that preserves meaning. The task is constrained enough that the schema-to-output gap is small.
+        "Cut 10%" is a number. You count your words, multiply by 0.9, and keep cutting until you hit the target. A machine can do this, and do it well. Language models are decent editors. Given a passage and the instruction "cut 20% while preserving meaning," they produce shorter text that preserves meaning. The task is constrained enough that the schema-to-output gap is small.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        "No orphan metaphors" is pattern-matching. An orphan metaphor is one introduced but never returned to &mdash; I called something a "garden" in paragraph two and never mentioned gardens again. Detectable. Fixable. Either develop the metaphor or kill it. The rule is binary and executable.
+        "No orphan metaphors" is pattern-matching. An orphan metaphor is one introduced but never returned to. I called something a "garden" in paragraph two and never mentioned gardens again. Detectable. Fixable. Either develop the metaphor or kill it. The rule is binary and executable.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -322,7 +322,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        "Check voice drift" is comparison. Read the first section. Read the last section. Do they sound like the same writer? If not, one of them has drifted and needs to be brought back. This is measurable &mdash; sentence length distribution, vocabulary overlap, metaphor density. Not perfectly measurable, but close enough to be useful.
+        "Check voice drift" is comparison. Read the first section. Read the last section. Do they sound like the same writer? If not, one of them has drifted and needs to be brought back. This is measurable: sentence length distribution, vocabulary overlap, metaphor density. Not perfectly measurable, but close enough to be useful.
       </p>
 
       <hr style="border: none; border-top: 1px solid var(--color-border); margin: var(--space-xl) 0;">
@@ -332,7 +332,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        If you wanted to build a "distilling writing style" tool &mdash; the prose equivalent of <code>uroboro distill</code> &mdash; you would mine revision history. Track changes in a document, version-controlled drafts, editor's notes. The diffs between versions would be style signals, just as refactoring diffs are code style signals. "This writer consistently cuts adverbs. This writer replaces passive voice with active. This writer shortens opening sentences in revision." Extractable. Formalizable. Real.
+        If you wanted to build a "distilling writing style" tool (the prose equivalent of <code>uroboro distill</code>), you would mine revision history. Track changes in a document, version-controlled drafts, editor's notes. The diffs between versions would be style signals, just as refactoring diffs are code style signals. "This writer consistently cuts adverbs. This writer replaces passive voice with active. This writer shortens opening sentences in revision." Extractable. Formalizable. Real.
       </p>
 
       <div style="background: var(--color-surface); border-left: 3px solid var(--color-border); padding: var(--space-md); margin-bottom: var(--space-md); font-size: 0.9rem;">
@@ -340,7 +340,7 @@ lastUpdated: 2026-02-17
           <span style="text-decoration: line-through; color: var(--color-text-secondary)">This is maybe the most practical insight in this zine: if you want to formalize someone's writing style, don't analyze their finished work. Analyze their revisions. The finished work shows you what they chose. The revisions show you what they chose <em>over</em>.</span>
         </p>
         <p style="margin-bottom: 0">
-          <em>Editor's note:</em> I'm leaving that struck-through paragraph as a demonstration. It's a good insight &mdash; possibly the best in this section &mdash; but it restates what the preceding paragraph already established. Keeping both would be redundant. In the first draft, I kept it. In revision, I see the redundancy. The revision rule "cut 10%" created the pressure to find it. This is exactly how formalized revision rules surface improvements that feel, in the moment, like aesthetic judgment. The rule created the condition. The judgment completed the act.
+          <em>Editor's note:</em> I'm leaving that struck-through paragraph as a demonstration. It's a good insight, possibly the best in this section, but it restates what the preceding paragraph already established. Keeping both would be redundant. In the first draft, I kept it. In revision, I see the redundancy. The revision rule "cut 10%" created the pressure to find it. This is exactly how formalized revision rules surface improvements that feel, in the moment, like aesthetic judgment. The rule created the condition. The judgment completed the act.
         </p>
       </div>
 
@@ -361,7 +361,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Structure formalized cleanly. Six sections, paired, ordered, templated. The schema captures this completely. A different writer following the same schema would produce a recognizably similar architecture &mdash; different content, same bones.
+        Structure formalized cleanly. Six sections, paired, ordered, templated. The schema captures this completely. A different writer following the same schema would produce a recognizably similar architecture. Different content, same bones.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -377,11 +377,11 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        And the specific sentence &mdash; the atomic unit, the thing you're reading right now &mdash; didn't formalize at all. I couldn't have schematized this paragraph before I wrote it. The schema told me this section needed to exist and roughly what it should contain. The manifest told me it should connect to the opening. But the words? The words were written, not derived.
+        And the specific sentence, the atomic unit, the thing you're reading right now, didn't formalize at all. I couldn't have schematized this paragraph before I wrote it. The schema told me this section needed to exist and roughly what it should contain. The manifest told me it should connect to the opening. But the words? The words were written, not derived.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This is the thesis, arrived at by demonstration rather than argument: creative decisions exist on a spectrum from fully formalizable to fully irreducible. The interesting work happens at the boundary. Structure and revision sit comfortably on the formal side. Voice and the specific sentence sit firmly on the other. Pacing, transitions, self-reference &mdash; these live in the middle, partially capturable, always leaking.
+        This is the thesis, arrived at by demonstration rather than argument: creative decisions exist on a spectrum from fully formalizable to fully irreducible. The interesting work happens at the boundary. Structure and revision sit comfortably on the formal side. Voice and the specific sentence sit firmly on the other. Pacing, transitions, self-reference: these live in the middle, partially capturable, always leaking.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -389,7 +389,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Go back and reread the first paragraph of this zine. It starts: "Every zine begins with a small act of fraud." I didn't know, when I wrote that line, that it was also about this schema &mdash; a formal structure pretending to contain a creative process, and doing so convincingly enough that you kept reading. The fraud is productive. The skeleton pretends to be the body. Sometimes that's enough to get the body moving.
+        Go back and reread the first paragraph of this zine. It starts: "Every zine begins with a small act of fraud." I didn't know, when I wrote that line, that it was also about this schema: a formal structure pretending to contain a creative process, and doing so convincingly enough that you kept reading. The fraud is productive. The skeleton pretends to be the body. Sometimes that's enough to get the body moving.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

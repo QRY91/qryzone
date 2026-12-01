@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: CLI Tooling Stack - qry.zone
+title: CLI tooling stack - qry.zone
 description: The tools that make terminal-first development work
 explore: true
 tagline: "The actual tools that make terminal-first development work"
@@ -8,7 +8,7 @@ exploreTags:
   - developer-tools
 status: evergreen
 connections:
-  - "CLI-First Development"
+  - "CLI-first development"
 firstCreated: 2026-01-08
 lastUpdated: 2026-01-12
 ---
@@ -20,18 +20,19 @@ lastUpdated: 2026-01-12
       <a href="/explore/" style="color: var(--color-accent); text-decoration: none; margin-bottom: var(--space-md); display: inline-block">
         &larr; Back to Explore
       </a>
-      <span class="status-badge status-seedling">seedling</span>
+      <span class="status-badge status-evergreen">evergreen</span>
       <h1 style="font-size: 2rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
-        CLI Tooling Stack
+        CLI tooling stack
       </h1>
       <p style="font-size: 1.1rem; color: var(--color-text-secondary); margin-bottom: var(--space-lg)">
         The tools that make terminal-first development work
       </p>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary);">June 2025</p>
     </div>
 
     <section style="margin-bottom: var(--space-xxl)">
       <p style="margin-bottom: var(--space-md)">
-        A CLI development environment is just tools composed together. Here's what I actually use and why. Not a recommendation list &mdash; a snapshot of what works for me right now.
+        A CLI development environment is just tools composed together. Here's what I use and why. Not a recommendation list. A snapshot of what works for me right now.
       </p>
     </section>
 
@@ -78,11 +79,11 @@ lazygit.nvim       -- git without leaving the editor</code></pre>
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Two layers. <code>gen.nvim</code> in the editor talks to local Ollama models for quick questions and small refactors. Claude Code in a terminal pane handles bigger tasks &mdash; architecture discussions, multi-file changes, the kind of thing where you need a collaborator not an autocomplete.
+        Two layers. <code>gen.nvim</code> in the editor talks to local Ollama models for quick questions and small refactors. Claude Code in a terminal pane handles bigger tasks: architecture discussions, multi-file changes, the kind of thing where you need a collaborator not an autocomplete.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Local models for privacy-sensitive work and offline. Cloud models when I need reasoning depth. The routing is manual &mdash; I pick the tool based on the task. Automated routing sounds cool but adds complexity I don't need.
+        Local models for privacy-sensitive work and offline. Cloud models when I need reasoning depth. The routing is manual. I pick the tool based on the task. Automated routing sounds cool but adds complexity I don't need.
       </p>
 
       <div style="background: var(--color-surface); padding: var(--space-lg); border-radius: var(--border-radius); margin-bottom: var(--space-md); font-family: var(--font-mono); font-size: 0.85rem; overflow-x: auto;">
@@ -124,7 +125,7 @@ zellij attach uroboro       # restore session (or create new)
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Visual diffing. <code>git diff</code> works for small changes. For big refactors across many files, a side-by-side visual diff is genuinely better. I use <code>delta</code> as a pager, which helps, but it's not the same as a GUI diff viewer.
+        Visual diffing. <code>git diff</code> works for small changes. For big refactors across many files, a side-by-side visual diff is better. I use <code>delta</code> as a pager, which helps, but it's not the same as a GUI diff viewer.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -132,7 +133,7 @@ zellij attach uroboro       # restore session (or create new)
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The stack isn't finished. It changes when I hit a new wall. That's the point &mdash; it's built from actual problems, not from a "recommended tools" list.
+        The stack isn't finished. It changes when I hit a new wall. It's built from problems I actually hit.
       </p>
     </section>
 

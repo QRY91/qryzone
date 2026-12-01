@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: The Landscape - qrazy - qry.zone
+title: The landscape - qrazy - qry.zone
 description: How React, Vue, Svelte, Solid, Alpine, and htmx solve the same three problems.
 ---
 
@@ -124,7 +124,7 @@ description: How React, Vue, Svelte, Solid, Alpine, and htmx solve the same thre
     </div>
 
     <header class="article-header">
-        <h1>The Landscape</h1>
+        <h1>The landscape</h1>
         <p class="article-subtitle">How the big frameworks solve the same problems</p>
     </header>
 
@@ -340,7 +340,7 @@ function Counter() {
 </div>{% endhighlight %}
 
             <p>
-                <strong>How it works:</strong> Alpine scans the DOM at runtime for <code>x-*</code> attributes. It wraps the data in a Proxy and re-evaluates bindings when state changes. Very similar to qrazy—we basically built a mini-Alpine.
+                <strong>How it works:</strong> Alpine scans the DOM at runtime for <code>x-*</code> attributes. It wraps the data in a Proxy and re-evaluates bindings when state changes. Very similar to qrazy. We basically built a mini-Alpine.
             </p>
 
             <div class="tradeoff-grid">
@@ -371,7 +371,7 @@ POST /increment
 return "Clicked 1 times"{% endhighlight %}
 
             <p>
-                <strong>How it works:</strong> htmx intercepts user actions and makes HTTP requests. The server responds with HTML, not JSON. htmx swaps that HTML into the page. The server IS the state—no client-side state management needed.
+                <strong>How it works:</strong> htmx intercepts user actions and makes HTTP requests. The server responds with HTML, not JSON. htmx swaps that HTML into the page. The server IS the state. No client-side state management needed.
             </p>
 
             <div class="tradeoff-grid">

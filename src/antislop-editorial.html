@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: De-slopping in practice - qry.zone
-description: Applying slop research to human-AI collaborative writing — what we found and what we built
+description: "Applying slop research to human-AI collaborative writing: what we found and what we built"
 explore: true
 tagline: "Applying slop research to human-AI collaborative writing"
 exploreTags:
@@ -13,7 +13,7 @@ status: growing
 connections:
   - "Recursive mirror"
   - "Writing styleguide"
-  - "Convergent Evolution in Personal AI Tooling"
+  - "Convergent evolution in personal AI tooling"
   - "Tuning the detector"
 firstCreated: 2026-02-16
 lastUpdated: 2026-02-16
@@ -31,7 +31,7 @@ lastUpdated: 2026-02-16
         De-slopping in practice
       </h1>
       <p style="font-size: 1.1rem; color: var(--color-text-secondary); margin-bottom: var(--space-lg)">
-        Applying slop research to human-AI collaborative writing &mdash; what we found and what we built
+        Applying slop research to human-AI collaborative writing: what we found and what we built
       </p>
       <p style="font-size: 0.85rem; color: var(--color-text-secondary);">February 2026</p>
     </div>
@@ -60,7 +60,7 @@ lastUpdated: 2026-02-16
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The Antislop paper's tools &mdash; the <a href="https://github.com/sam-paech/auto-antislop" target="_blank" rel="noopener noreferrer">Antislop Sampler</a> and FTPO training method &mdash; work at inference time. They intervene during text generation, detecting overused patterns as they form and steering the model toward alternatives. Effective, but they require GPU infrastructure and direct access to model weights or logprobs.
+        The Antislop paper's tools (the <a href="https://github.com/sam-paech/auto-antislop" target="_blank" rel="noopener noreferrer">Antislop Sampler</a> and FTPO training method) work at inference time. They intervene during text generation, detecting overused patterns as they form and steering the model toward alternatives. Effective, but they require GPU infrastructure and direct access to model weights or logprobs.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -68,7 +68,7 @@ lastUpdated: 2026-02-16
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This site has twenty-odd articles, most written with AI collaboration. The <a href="/recursive-mirror/">recursive mirror</a> experiment was explicitly about this &mdash; feeding journal entries to Claude, getting a voice analysis back, using that analysis to guide the writing of the article about the analysis. The question that exercise left open: how do you know when the AI's patterns have replaced yours?
+        This site has twenty-odd articles, most written with AI collaboration. The <a href="/recursive-mirror/">recursive mirror</a> experiment was explicitly about this: feeding journal entries to Claude, getting a voice analysis back, using that analysis to guide the writing of the article about the analysis. The question that exercise left open: how do you know when the AI's patterns have replaced yours?
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -86,7 +86,7 @@ lastUpdated: 2026-02-16
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The word-level banlists were clean. No "flickered", no "murmured", no "gaze" or "shimmered". Technical writing doesn't trigger the same slop as creative fiction &mdash; the paper's most overrepresented patterns cluster around literary description and character action, which isn't the register these articles are written in.
+        The word-level banlists were clean. No "flickered", no "murmured", no "gaze" or "shimmered". Technical writing doesn't trigger the same slop as creative fiction. The paper's most overrepresented patterns cluster around literary description and character action, which isn't the register these articles are written in.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -112,7 +112,7 @@ lastUpdated: 2026-02-16
       </ul>
 
       <p style="margin-bottom: var(--space-md)">
-        Twelve edits total. The article was already strong &mdash; specific timestamps, honest self-critique, no hedging on the parts that matter. The slop was in the connective tissue, not the substance. Transitions and diplomatic framings where the model was smoothing edges that didn't need smoothing.
+        Twelve edits total. The article was already strong: specific timestamps, honest self-critique, no hedging on the parts that matter. The slop was in the connective tissue, not the substance. Transitions and diplomatic framings where the model was smoothing edges that didn't need smoothing.
       </p>
     </section>
 
@@ -126,7 +126,7 @@ lastUpdated: 2026-02-16
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <a href="https://github.com/QRY91/slopsquid" target="_blank" rel="noopener noreferrer">SlopSquid</a> started as an abandoned browser extension prototype &mdash; vague ambitions about "detecting AI artifacts" without the data to back it up. The Antislop paper provides exactly that data. Word-level frequency ratios across 67 models. Trigram overuse percentages. Regex patterns for structural constructions like "It's not X, it's Y" (6.3x more prevalent in LLM output than human writing).
+        <a href="https://github.com/QRY91/slopsquid" target="_blank" rel="noopener noreferrer">SlopSquid</a> started as an abandoned browser extension prototype with vague ambitions about "detecting AI artifacts" without the data to back it up. The Antislop paper provides exactly that data. Word-level frequency ratios across 67 models. Trigram overuse percentages. Regex patterns for structural constructions like "It's not X, it's Y" (6.3x more prevalent in LLM output than human writing).
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -143,7 +143,7 @@ lastUpdated: 2026-02-16
 .   0.0  clean       0 hits    582 words  recursive-mirror.html</p>
 
       <p style="margin-bottom: var(--space-md)">
-        The styleguide scores "moderate" because it literally lists slop words as examples. This article scores low because its mentions are in quotation context. Everything else reads clean. The convergent-evolution article &mdash; 3,957 words of AI-collaborative writing &mdash; lands at 0.5/100 with a single hit.
+        The styleguide scores "moderate" because it literally lists slop words as examples. This article scores low because its mentions are in quotation context. Everything else reads clean. The convergent-evolution article, 3,957 words of AI-collaborative writing, lands at 0.5/100 with a single hit.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -157,11 +157,11 @@ lastUpdated: 2026-02-16
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The Antislop paper itself flags this problem. Hard bans on vocabulary cause worse output degradation than the slop they prevent. Token banning &mdash; the naive approach of just blocking words &mdash; crashed writing quality scores from 68 to 28 in their tests. The model collapses into repetition and incoherence when you take away too many of its preferred paths.
+        The Antislop paper itself flags this problem. Hard bans on vocabulary cause worse output degradation than the slop they prevent. Token banning, the naive approach of just blocking words, crashed writing quality scores from 68 to 28 in their tests. The model collapses into repetition and incoherence when you take away too many of its preferred paths.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Their solution: soft bans. Reduce the probability of overused patterns without eliminating them entirely. If "flickered" is genuinely the right word in context, it should still be available. The system suppresses the default, not the deliberate choice.
+        Their solution: soft bans. Reduce the probability of overused patterns without eliminating them entirely. If "flickered" is the right word in context, it should still be available. The system suppresses the default, not the deliberate choice.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -169,7 +169,7 @@ lastUpdated: 2026-02-16
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This connects to something the <a href="/recursive-mirror/">recursive mirror</a> experiment revealed: the AI captures your refined voice, not your raw one. The aspirational version. What emerges when writing for an audience. Slop detection works the other way &mdash; it catches the moments where the AI's default voice replaced yours. Between the two, you get a clearer picture of where the collaboration stands.
+        This connects to something the <a href="/recursive-mirror/">recursive mirror</a> experiment revealed: the AI captures your refined voice, not your raw one. The aspirational version. What emerges when writing for an audience. Slop detection works the other way. It catches the moments where the AI's default voice replaced yours. Between the two, you get a clearer picture of where the collaboration stands.
       </p>
     </section>
 
@@ -179,7 +179,7 @@ lastUpdated: 2026-02-16
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The paper focused on creative fiction. Their banlists cluster around literary description &mdash; character names, sensory phrases, atmospheric constructions. Technical and analytical writing has different slop patterns: hedging phrases, diplomatic both-sides framings, throat-clearing transitions. The framework generalizes. The specific banlists don't.
+        The paper focused on creative fiction. Their banlists cluster around literary description: character names, sensory phrases, atmospheric constructions. Technical and analytical writing has different slop patterns: hedging phrases, diplomatic both-sides framings, throat-clearing transitions. The framework generalizes. The specific banlists don't.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -187,7 +187,7 @@ lastUpdated: 2026-02-16
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        For now, we have a number for how sloppy our text is. The articles on this site score low &mdash; against fiction banlists. That's the wrong test for technical writing. Nobody's "flickering" in a blog post about SQLite. The question is whether a detector tuned for analytical prose &mdash; hedging phrases, diplomatic framings, the word "ecosystem" &mdash; finds the same clean result.
+        For now, we have a number for how sloppy our text is. The articles on this site score low. Against fiction banlists. That's the wrong test for technical writing. Nobody's "flickering" in a blog post about SQLite. The question is whether a detector tuned for analytical prose (hedging phrases, diplomatic framings, the word "ecosystem") finds the same clean result.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

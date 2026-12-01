@@ -172,7 +172,7 @@ Object.observe(obj, function(changes) {
             <span class="era">~2016 — Modern</span>
             <h4>Proxy</h4>
             <p>
-                Wrap the entire object in a trap. Intercept <em>all</em> property access—get, set, delete, even <code>in</code> checks.
+                Wrap the entire object in a trap. Intercept <em>all</em> property access: get, set, delete, even <code>in</code> checks.
             </p>
             <pre><code class="language-javascript">const state = new Proxy(data, {
   set(target, prop, value) {
@@ -217,7 +217,7 @@ Object.observe(obj, function(changes) {
     <section>
         <h2>The array problem</h2>
         <p>
-            Arrays are tricky. <code>arr[0] = 'x'</code> triggers the Proxy's <code>set</code> trap. But <code>arr.push('x')</code> doesn't—it calls a method, not a setter.
+            Arrays are tricky. <code>arr[0] = 'x'</code> triggers the Proxy's <code>set</code> trap. But <code>arr.push('x')</code> doesn't. It calls a method, not a setter.
         </p>
         <p>
             qrazy's solution: intercept the method calls.
@@ -273,7 +273,7 @@ setCount(count() + 1);  // triggers update</code></pre>
             <li><strong>Signals</strong> are fine-grained. Each signal knows exactly which DOM nodes depend on it.</li>
         </ul>
         <p>
-            Signals are theoretically faster (no unnecessary checks), but Proxies feel more natural (just use normal objects). qrazy uses Proxies because they're simpler to understand—and for learning, simplicity wins.
+            Signals are theoretically faster (no unnecessary checks), but Proxies feel more natural (just use normal objects). qrazy uses Proxies because they're simpler to understand, and for learning, simplicity wins.
         </p>
     </section>
 
@@ -321,7 +321,7 @@ setCount(count() + 1);  // triggers update</code></pre>
     </section>
 
     <nav class="nav-footer">
-        <a href="/qrazy/">← Back to overview</a>
+        <a href="/qrazy/">← Back to qrazy</a>
         <a href="/qrazy/binding/">Next: Binding →</a>
     </nav>
 </article>

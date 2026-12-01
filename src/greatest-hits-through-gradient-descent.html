@@ -74,11 +74,11 @@ lastUpdated: 2026-02-20
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Here's what happened. Reinforcement Learning from Human Feedback works by showing human raters two outputs and asking which one is better. The raters are humans. Humans have responded to tricolons, antithesis, and anaphora for millennia. When a model output uses these structures, raters prefer it. The preference signal propagates backward. The model learns: these patterns score well.
+        Reinforcement Learning from Human Feedback works by showing human raters two outputs and asking which one is better. The raters are humans. Humans have responded to tricolons, antithesis, and anaphora for millennia. When a model output uses these structures, raters prefer it. The preference signal propagates backward. The model learns: these patterns score well.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The signal is correct. That's the uncomfortable part. The patterns <em>do</em> make prose feel more compelling in isolation. A single paragraph with a well-placed tricolon genuinely reads better than one without. The rater isn't wrong. Martin Luther King Jr.'s "I have a dream" is anaphora at full sprint and it moved a nation.
+        The signal is correct. That's the uncomfortable part. The patterns <em>do</em> make prose feel more compelling in isolation. A single paragraph with a well-placed tricolon reads better than one without. The rater isn't wrong. Martin Luther King Jr.'s "I have a dream" is anaphora at full sprint and it moved a nation.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -86,7 +86,7 @@ lastUpdated: 2026-02-20
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Pattern density, not pattern presence, is the actual failure mode.
+        The failure mode is density.
       </p>
     </section>
 
@@ -102,7 +102,7 @@ lastUpdated: 2026-02-20
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        It misses the structural layer entirely. Pattern repetition rate, positional entropy of rhetorical devices, variation in sentence architecture across a document &mdash; the actual signal for mechanical writing. The detector flags "delve" and misses three consecutive paragraphs using identical antithetical reframes.
+        It misses the structural layer entirely. Pattern repetition rate, positional entropy of rhetorical devices, variation in sentence architecture across a document. That's where mechanical writing shows. The detector flags "delve" and misses three consecutive paragraphs using identical antithetical reframes.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -110,11 +110,11 @@ lastUpdated: 2026-02-20
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Academic prose gets a pass too. "The hermeneutical implications of the aforementioned paradigmatic shift vis-&agrave;-vis the epistemological framework necessitate a reconceptualization of..." &mdash; that's not writing, it's a word count wearing a trench coat.
+        Academic prose gets a pass too. "The hermeneutical implications of the aforementioned paradigmatic shift vis-&agrave;-vis the epistemological framework necessitate a reconceptualization of..." That's a word count wearing a trench coat.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The folk detector fires on the AI distribution and ignores identical pattern density on human distributions. Same disease, different symptoms, selective diagnosis.
+        The folk detector fires on the AI distribution and ignores identical pattern density on human distributions. Same disease. Selective diagnosis.
       </p>
     </section>
 
@@ -126,7 +126,7 @@ lastUpdated: 2026-02-20
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        This article started as a conversation. I was writing steganographic poetry &mdash; lines of text where the repetition is the canvas and the deviations are the message. Hide emotional arcs in monotony. Reward the reader who pays attention. Punish the one who skims:
+        This article started as a conversation. I was writing steganographic poetry: lines of text where the repetition is the canvas and the deviations are the message. Hide emotional arcs in monotony. Reward the reader who pays attention. Punish the one who skims:
       </p>
 
       <div style="background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--border-radius); padding: var(--space-lg); margin-bottom: var(--space-lg); font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.5; color: var(--color-text-secondary); overflow-x: auto;"><pre style="margin: 0; white-space: pre-wrap;">if all you read is the words you will never get what i am trying to say.
@@ -158,7 +158,7 @@ if all you read is the words you will never get what i am trying to say.
 if all you read is the words you will never get what i am trying to say.</pre></div>
 
       <p style="margin-bottom: var(--space-md)">
-        Claude got it immediately, started producing variations, and offered structural suggestions &mdash; clustering deviations for urgency, single-word swaps for subtlety:
+        Claude got it immediately, started producing variations, and offered structural suggestions, like clustering deviations for urgency, single-word swaps for subtlety:
       </p>
 
       <p style="margin-bottom: var(--space-sm); font-size: 0.85rem; color: var(--color-text-secondary); font-family: var(--font-mono);">
@@ -215,7 +215,7 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Then I asked Claude to explore the patterns people call slop &mdash; the rote rhetorical figures that commercial writing has leaned on for decades. Use famous, well-loved human quotes to show why the structure gets a positive signal in RLHF. It produced a casual, expansive argument with examples from Caesar to Churchill to Oscar Wilde. Heavy on antithesis. Heavy on tricolons. Heavy on the exact patterns it was analyzing. The form colonized the output even as the output was <em>about</em> the form.
+        Then I asked Claude to explore the patterns people call slop, the rote rhetorical figures that commercial writing has leaned on for decades. Use famous, well-loved human quotes to show why the structure gets a positive signal in RLHF. It produced a casual, expansive argument with examples from Caesar to Churchill to Oscar Wilde. Heavy on antithesis. Heavy on tricolons. Heavy on the exact patterns it was analyzing. The form colonized the output even as the output was <em>about</em> the form.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -257,7 +257,7 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        My steganographic poem &mdash; lines of text hiding an emotional arc in repetition &mdash; triggered an automated classifier. The prompt explicitly flagged it as a creative exercise. The content safety system appended a mental health resources banner beneath Claude's response anyway. A response that had engaged thoughtfully with the form, identified the hidden narrative, and suggested structural improvements.
+        My steganographic poem triggered an automated classifier. The prompt explicitly flagged it as a creative exercise. The content safety system appended a mental health resources banner beneath Claude's response anyway. A response that had engaged thoughtfully with the form, identified the hidden narrative, and suggested structural improvements.
       </p>
 
       <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: var(--space-md) var(--space-lg); margin: var(--space-lg) 0; display: flex; align-items: center; gap: var(--space-md); font-size: 0.85rem; color: var(--color-text-secondary);">
@@ -276,7 +276,7 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This isn't a complaint about safety classifiers. They serve a real purpose and erring toward caution is defensible. But it's a clean demonstration of the difference between reading and pattern-matching &mdash; the same difference that separates engaging with writing from flagging it as slop.
+        I'm not complaining about safety classifiers. They serve a real purpose, and erring toward caution is defensible. But it's a clean demo of reading versus pattern-matching. Same gap as engaging with writing versus flagging it as slop.
       </p>
     </section>
 
@@ -300,15 +300,15 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The compressed passage above proves this is fixable. The dense version uses almost none of the crowd-pleasing patterns &mdash; not because the model can't produce them, but because the prompt context didn't reward them. The patterns aren't hardwired. They're responsive.
+        The compressed passage above proves this is fixable. The dense version uses almost none of the crowd-pleasing patterns. The model can produce them. The prompt just didn't reward them.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Which means most people complaining about AI writing style are complaining about the <em>default prompt</em> &mdash; the generic, contextless, "write me something" invocation that triggers the broadest, safest, most universally-preferred patterns. The model gives you Gettysburg Address scaffolding for a grocery list because the grocery list didn't specify what scaffolding it wanted.
+        Which means most people complaining about AI writing style are complaining about the <em>default prompt</em>: the generic, contextless, "write me something" invocation that triggers the broadest, safest, most universally-preferred patterns. The model gives you Gettysburg Address scaffolding for a grocery list because the grocery list didn't specify what scaffolding it wanted.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Specificity is the fix. The model already knows how to write in a dozen registers. It demonstrated three in a single conversation &mdash; casual analytical, dense academic, and steganographic poetry &mdash; without breaking stride. The constraint was never capability. It was invitation.
+        Specificity is the fix. The model already knows how to write in a dozen registers. It did three in a single conversation (casual analytical, dense academic, steganographic poetry) without breaking stride. It could always do this. Nobody asked.
       </p>
     </section>
 
@@ -320,7 +320,7 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        One more thing. The compressed version of the argument &mdash; the dense pass &mdash; uses antithetical reframe in its closing line: "The fix isn't removing the patterns from the model's repertoire. It's moving the reward horizon."
+        One more thing. The dense pass uses an antithetical reframe in its closing line: "The fix isn't removing the patterns from the model's repertoire. It's moving the reward horizon."
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -328,11 +328,11 @@ the world is quiet and the morning looks the same as tomorrow.</pre></div>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        It suggests something interesting: rhetorical patterns might be genuinely hard to avoid even when you're explicitly trying to, because they're not stylistic decoration &mdash; they're cognitive scaffolding. The brain reaches for "not X, but Y" because antithesis is how humans process contrast. The tricolon lands because three is the minimum number of items that establishes a pattern. These aren't arbitrary conventions. They're structural features of how human cognition processes language.
+        So maybe these patterns are hard to avoid even when you're trying, because they're closer to cognitive scaffolding than decoration. The brain reaches for "not X, but Y" because antithesis is how we process contrast. The tricolon lands because three is the minimum number of items that establishes a pattern.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The models aren't wrong to use them. They're wrong to <em>over</em>-use them. And people aren't wrong to notice the overuse. They're wrong to blame the pattern instead of the repetition.
+        The models <em>over</em>-use them. People notice the overuse, then blame the pattern instead of the repetition.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

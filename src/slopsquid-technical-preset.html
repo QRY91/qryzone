@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Tuning the detector - qry.zone
-description: Building a domain-specific slop preset for technical writing — and what it found
+description: Building a domain-specific slop preset for technical writing, and what it found
 date: 2026-02-17
 explore: true
 exploreTags:
@@ -13,7 +13,7 @@ status: growing
 connections:
   - "De-slopping in practice"
   - "Writing styleguide"
-  - "Convergent Evolution in Personal AI Tooling"
+  - "Convergent evolution in personal AI tooling"
 firstCreated: 2026-02-17
 lastUpdated: 2026-02-17
 ---
@@ -30,7 +30,7 @@ lastUpdated: 2026-02-17
         Tuning the detector
       </h1>
       <p style="font-size: 1.1rem; color: var(--color-text-secondary); margin-bottom: var(--space-lg)">
-        Building a domain-specific slop preset for technical writing &mdash; and what it found
+        Building a domain-specific slop preset for technical writing, and what it found
       </p>
       <p style="font-size: 0.85rem; color: var(--color-text-secondary);">February 2026</p>
     </div>
@@ -41,7 +41,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        That was the plan all along. The paper's banlists target creative fiction &mdash; sensory clich&eacute;s, character name fixation, atmospheric prose. Nobody's "flickering" or "murmuring" in a technical blog post. We needed patterns for the kind of writing actually happening here: analytical, opinionated, technical.
+        That was the plan all along. The paper's banlists target creative fiction: sensory clich&eacute;s, character name fixation, atmospheric prose. Nobody's "flickering" or "murmuring" in a technical blog post. We needed patterns for the kind of writing actually happening here: analytical, opinionated, technical.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -55,11 +55,11 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        SlopSquid now supports a <code>--preset</code> flag. Presets are additive &mdash; they layer domain-specific patterns on top of the base Antislop data. The <code>technical</code> preset adds three detection layers for analytical writing:
+        SlopSquid now supports a <code>--preset</code> flag. Presets are additive. They layer domain-specific patterns on top of the base Antislop data. The <code>technical</code> preset adds three detection layers for analytical writing:
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>25 words</strong> that AI reaches for in technical contexts. "Crucial", "pivotal", "multifaceted", "actionable", "ecosystem", "demystify". These aren't wrong. They're the words where, if you see three in a paragraph, the model was in autopilot mode. Same diagnostic as the creative-fiction list &mdash; frequency is the signal, not the word itself.
+        <strong>25 words</strong> that AI reaches for in technical contexts. "Crucial", "pivotal", "multifaceted", "actionable", "ecosystem", "demystify". Nothing wrong with any of them. They're the words where, if you see three in a paragraph, the model was in autopilot mode. Same diagnostic as the creative-fiction list &mdash; frequency is the signal, not the word itself.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -92,7 +92,7 @@ lastUpdated: 2026-02-17
       </ul>
 
       <p style="margin-bottom: var(--space-md)">
-        Each entry has a weight based on estimated overuse ratio, same as the base data. The scoring math stays the same &mdash; weighted hits per thousand words, scaled 0-100.
+        Each entry has a weight based on estimated overuse ratio, same as the base data. The scoring math stays the same: weighted hits per thousand words, scaled 0-100.
       </p>
     </section>
 
@@ -137,11 +137,11 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        But a human writer would vary: "tools", "stack", "setup", "collection", or just name the specific things. The model reaches for "ecosystem" every time because it's a safe, slightly-elevated word that sounds technical without committing to specifics. It's the technical-writing equivalent of "flickered" &mdash; not the wrong word, but the default word.
+        But a human writer would vary: "tools", "stack", "setup", "collection", or just name the specific things. The model reaches for "ecosystem" every time because it's a safe, slightly-elevated word that sounds technical without committing to specifics. It's the technical-writing equivalent of "flickered". Not the wrong word. The default word.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The biggest offender was predictable: <code>microstudio-project-ecosystem.html</code>, a hidden workshop doc that jumped from 2 hits to 24 with the technical preset. It literally has "ecosystem" in the title and uses it 22 times in 1,000 words. That document was generated with heavy AI assistance for internal planning &mdash; exactly the context where these patterns accumulate fastest.
+        The biggest offender was predictable: <code>microstudio-project-ecosystem.html</code>, a hidden workshop doc that jumped from 2 hits to 24 with the technical preset. It literally has "ecosystem" in the title and uses it 22 times in 1,000 words. That document was generated with heavy AI assistance for internal planning, exactly the context where these patterns accumulate fastest.
       </p>
 
       <p style="margin-bottom: var(--space-md); padding: var(--space-md); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--border-radius); font-family: var(--font-mono); font-size: 0.85rem; white-space: pre; overflow-x: auto;">Biggest score changes (baseline → technical):
@@ -163,7 +163,7 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The <a href="/it-smash/">it-smash</a> article scored 3 hits for "let's explore" &mdash; all three are deliberate mockery of that exact pattern. The article is about how AI assistants use "let's explore that" to deflect instead of giving direct answers. The detection is technically correct and contextually wrong.
+        The <a href="/it-smash/">it-smash</a> article scored 3 hits for "let's explore". All three are deliberate mockery of that exact pattern. The article is about how AI assistants use "let's explore that" to deflect instead of giving direct answers. The detection is technically correct and contextually wrong.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -181,11 +181,11 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The first editorial said the site was clean. With the right detector, it's still clean &mdash; average score is 1.0/100 &mdash; but we can see 47% more of the AI's fingerprints. The creative-fiction banlist was asking the wrong questions. "Did the model use literary clich&eacute;s?" No. "Did the model reach for its default technical vocabulary?" Yes, 49 times with a single word.
+        The first editorial said the site was clean. With the right detector, it's still clean (average score 1.0/100), but we can see 47% more of the AI's fingerprints. The creative-fiction banlist was asking the wrong questions. "Did the model use literary clich&eacute;s?" No. "Did the model reach for its default technical vocabulary?" Yes, 49 times with a single word.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The published articles still score low. The detections cluster in draft documents and planning docs &mdash; the writing where AI does the heaviest lifting and human editing is lightest. That tracks. The editing pass catches a lot. But now we have a better checklist for what to catch.
+        The published articles still score low. The detections cluster in draft documents and planning docs: the writing where AI does the heaviest lifting and human editing is lightest. That tracks. The editing pass catches a lot. But now we have a better checklist for what to catch.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -199,7 +199,7 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The preset system works. <code>slopsquid score --preset technical</code> gives a different, more useful picture for this kind of content. The next question is whether these weights are calibrated correctly. The technical preset uses estimated overuse ratios, not measured ones &mdash; we don't have 67-model frequency data for technical writing the way the Antislop paper has for fiction.
+        The preset system works. <code>slopsquid score --preset technical</code> gives a different, more useful picture for this kind of content. The next question is whether these weights are calibrated correctly. The technical preset uses estimated overuse ratios, not measured ones. We don't have 67-model frequency data for technical writing the way the Antislop paper has for fiction.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

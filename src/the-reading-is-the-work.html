@@ -31,7 +31,7 @@ connections:
             The thing that actually works is a spreadsheet.
         </p>
         <p>
-            Open one. Paste in a hundred real outputs from your AI product. Label each row with what went wrong &mdash; or nothing, if it's fine. Pivot-table the failures by category. Target the biggest category first. That is the method. <a href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener noreferrer">Hamel teaches it</a>. His students from OpenAI, Anthropic, and Google learn it. And the engineer response is almost always the same: <em>surely we can skip the spreadsheet and build the tool.</em>
+            Open one. Paste in a hundred real outputs from your AI product. Label each row with what went wrong, or nothing if it's fine. Pivot-table the failures by category. Target the biggest category first. That is the method. <a href="https://hamel.dev/blog/posts/evals/" target="_blank" rel="noopener noreferrer">Hamel teaches it</a>. His students from OpenAI, Anthropic, and Google learn it. And the engineer response is almost always the same: <em>surely we can skip the spreadsheet and build the tool.</em>
         </p>
         <p>
             You can't. That's the heresy, and it's a real one.
@@ -42,7 +42,7 @@ connections:
 
     <section>
         <p>
-            I built a full eval harness for a customer-support-agent product this month. Promptfoo with fixtures pulled from real reviewer corrections, Ollama for fast local runs, an Anthropic model as the judge, side-by-side HTML reports. The whole stack works &mdash; you can run prompt A against prompt B on identical inputs and see every difference.
+            I built a full eval harness for a customer-support-agent product this month. Promptfoo with fixtures pulled from real reviewer corrections, Ollama for fast local runs, an Anthropic model as the judge, side-by-side HTML reports. The whole stack works. You can run prompt A against prompt B on identical inputs and see every difference.
         </p>
         <p>
             That's the floor. CI refuses to merge a change that makes things measurably worse on the fixtures we have today. We weren't going to ship prompt edits by vibes.
@@ -51,7 +51,7 @@ connections:
             It does not raise the ceiling.
         </p>
         <p>
-            The ceiling moves when somebody reads twenty outputs by hand, notices the model is inventing procedure names when customers ask about billing, tags the failure mode, edits the prompt, reruns, and decides whether the edit helped. No tool produces that noticing. The tool shows you the diff. The diff is not the insight.
+            The ceiling moves when somebody reads twenty outputs by hand, notices the model is inventing procedure names when customers ask about billing, tags the failure mode, edits the prompt, reruns, and decides whether the edit helped. No tool does the noticing. The tool shows you the diff. Somebody still has to read it.
         </p>
     </section>
 
@@ -59,13 +59,13 @@ connections:
 
     <section>
         <p>
-            Hamel's pedagogy is blunt: <em>error analysis is the core workflow, not eval design.</em> Evals flow from observation. You cannot write a rubric for a failure you have not seen. Generic rubrics &mdash; "helpfulness," "correctness," "fluency" &mdash; miss what actually breaks in your specific product. The failures you want to catch only surface when a human reads outputs, and the rubric is a crystallization of what that human kept noticing.
+            Hamel's pedagogy is blunt: <em>error analysis is the core workflow, not eval design.</em> Evals flow from observation. You cannot write a rubric for a failure you have not seen. Generic rubrics ("helpfulness," "correctness," "fluency") miss what breaks in your specific product. The failures you want to catch only surface when a human reads outputs, and the rubric is a crystallization of what that human kept noticing.
         </p>
         <p>
             Related: binary judge scores beat 1&ndash;5 scales. Nobody knows what "3 out of 5" means, and the middle of the scale is where all the interesting judgments live. Force true/false and you have a measurement. Allow gradients and you have a vibe dressed up as data.
         </p>
         <p>
-            The judge itself has to be validated against humans. Hold back a hand-labeled set, compute true-positive and true-negative rates against the judge's decisions, fix the rubric if the numbers are bad. The judge is not ground truth. Humans reading outputs are ground truth. The judge is an approximation that stays honest only as long as you keep grounding it against the humans.
+            The judge itself has to be validated against humans. Hold back a hand-labeled set, compute true-positive and true-negative rates against the judge's decisions, fix the rubric if the numbers are bad. Humans reading outputs are ground truth. The judge is an approximation that stays honest only as long as you keep grounding it against them.
         </p>
         <p>
             Every layer of the stack delegates judgment downward until it reaches a person reading. If no person is reading, the stack is not measuring quality. It is generating confidence about quality, which is a different and worse thing.
@@ -76,7 +76,7 @@ connections:
 
     <section>
         <p>
-            Why is this hard for engineers to accept? Because the tool-building instinct is strong and the reading instinct is weak. Building a pipeline feels like progress. Reading twenty outputs feels like not-progress &mdash; no commit, no merge, no green check. The same trap operates in testing: the test file exists, therefore the thing is tested. Except evals are worse, because the eval can pass and the product can still be broken, and you won't find out until a customer tells you.
+            Why is this hard for engineers to accept? Because the tool-building instinct is strong and the reading instinct is weak. Building a pipeline feels like progress. Reading twenty outputs feels like not-progress. No commit, no merge, no green check. The same trap operates in testing: the test file exists, therefore the thing is tested. Except evals are worse, because the eval can pass and the product can still be broken, and you won't find out until a customer tells you.
         </p>
         <p>
             The manual loop produces no clean artifact. You read. You notice. You change a sentence in the prompt. You read again. After two hours you have a paragraph in a lab notebook: <em>what I changed, what got better, what got worse, what I suspect next.</em> That paragraph is the deliverable. The prompt diff is a side effect.
@@ -104,7 +104,7 @@ connections:
             Operational notes.
         </p>
         <p>
-            Stop condition for a round: when the pivot table stops surprising you. If round three shows the same top failure tag as round two and your edit didn't move it, the prompt is not the problem. Go up a layer &mdash; check the schema description, the retrieval context shape, the locale primer &mdash; and come back down.
+            Stop condition for a round: when the pivot table stops surprising you. If round three shows the same top failure tag as round two and your edit didn't move it, the prompt is not the problem. Go up a layer (schema description, retrieval context shape, locale primer) and come back down.
         </p>
         <p>
             Budget: two hours for a round of twenty. More than that and you're over-engineering per round. Less and you skipped the tagging. The tagging is the part that compounds, because tags are what become future rubric items.
@@ -121,7 +121,7 @@ connections:
 
     <section>
         <p>
-            The heresy isn't <em>don't build tools.</em> It's that the tool doesn't teach you what the tool should measure. The tool can only check the things a human has already decided are checkable.
+            Build the tools. Just know the tool won't teach you what it should measure. It can only check the things a human has already decided are checkable.
         </p>
         <p>
             Open a spreadsheet. Read twenty outputs. Notice something. That is the job.

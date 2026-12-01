@@ -97,7 +97,7 @@ description: 108 edits to Rust code I can't write, from a plan I could
 
     <div style="margin-bottom: var(--space-xl)">
       <a href="/what-does-thinking-look-like/" style="color: var(--color-accent); text-decoration: none; margin-bottom: var(--space-md); display: inline-block">
-        &larr; What does thinking look like
+        &larr; Back to What does thinking look like
       </a>
       <h1 style="font-size: 2rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
         The oneshot
@@ -118,7 +118,7 @@ description: 108 edits to Rust code I can't write, from a plan I could
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Factorio: Space Age added multiple planets. Every tool in factorioctl hardcoded <code>game.surfaces[1]</code> &mdash; Nauvis, the starting planet. 55 occurrences across 3 files. An agent on Vulcanus would try to mine from Nauvis. Useless.
+        Factorio: Space Age added multiple planets. Every tool in factorioctl hardcoded <code>game.surfaces[1]</code>: Nauvis, the starting planet. 55 occurrences across 3 files. An agent on Vulcanus would try to mine from Nauvis. Useless.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -228,7 +228,7 @@ description: 108 edits to Rust code I can't write, from a plan I could
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The session resumed exactly where it stopped. The build hadn't completed &mdash; the process died with the laptop &mdash; so it ran <code>cargo build --release</code> again. The Rust compiler found what the plan missed: three CLI modules (<code>map.rs</code>, <code>power.rs</code>, <code>research.rs</code>) that also called the updated functions. 21 more tool calls. Fixed. Rebuilt. Clean compile.
+        The session resumed exactly where it stopped. The build hadn't completed (the process died with the laptop), so it ran <code>cargo build --release</code> again. The Rust compiler found what the plan missed: three CLI modules (<code>map.rs</code>, <code>power.rs</code>, <code>research.rs</code>) that also called the updated functions. 21 more tool calls. Fixed. Rebuilt. Clean compile.
       </p>
 
       <div class="session-block"><span class="dim">09:04:34</span> Build succeeds with only pre-existing warnings (no new ones).
@@ -247,7 +247,7 @@ description: 108 edits to Rust code I can't write, from a plan I could
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The clever part wasn't the code. It was the plan's core insight: every agent already has a character, and every character already has a <code>.surface</code> property. Instead of adding a <code>surface_name</code> parameter to every MCP tool &mdash; which would mean changing every tool's schema, every call site, every test &mdash; just derive it from the character.
+        The clever part was the plan's core insight: every agent already has a character, and every character already has a <code>.surface</code> property. Instead of adding a <code>surface_name</code> parameter to every MCP tool, which would mean changing every tool's schema, every call site and every test, just derive it from the character.
       </p>
 
       <div class="session-block"><span class="dim">Before:</span>
@@ -269,7 +269,7 @@ fn character_preamble(agent_id: &str) -&gt; String {
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        I knew that because I built the mod, the bridge, and the dashboard. I understood the architecture from every angle except the one that writes <code>.rs</code> files. The plan had file paths, line numbers, function names, exact code snippets. It had a list of what stays unchanged and why. It had a verification strategy that used the Rust compiler itself as the test suite &mdash; <code>cargo build</code> catches every missing <code>agent_id</code> argument.
+        I knew that because I built the mod, the bridge, and the dashboard. I understood the architecture from every angle except the one that writes <code>.rs</code> files. The plan had file paths, line numbers, function names, exact code snippets. It had a list of what stays unchanged and why. It had a verification strategy that used the Rust compiler itself as the test suite: <code>cargo build</code> catches every missing <code>agent_id</code> argument.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -303,7 +303,7 @@ fn character_preamble(agent_id: &str) -&gt; String {
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        I don't know Rust. I do know what my system needs to do on other planets. Those are different kinds of knowledge and they live in different places. The plan came from months of building adjacent layers &mdash; the mod, the bridge, the dashboard &mdash; where I learned the architecture by using it, not by reading it.
+        I don't know Rust. I do know what my system needs to do on other planets. Those are different kinds of knowledge and they live in different places. The plan came from months of building adjacent layers (the mod, the bridge, the dashboard), where I learned the architecture by using it instead of reading about it.
       </p>
 
       <p style="margin-bottom: var(--space-md)">

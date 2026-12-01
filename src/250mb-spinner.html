@@ -10,24 +10,25 @@ exploreTags:
 status: seedling
 connections:
   - "The sailboat test"
-  - "Optimization through removal"
-  - "Steampunk Engineering"
+  - "Steampunk engineering"
 firstCreated: 2026-02-18
 lastUpdated: 2026-02-18
 ---
 
 <article class="article">
     <header class="article-header">
+        <a href="/explore/" style="color: var(--color-accent); text-decoration: none; margin-bottom: var(--space-md); display: inline-block">&larr; Back to Explore</a>
         <span class="status-badge status-seedling">seedling</span>
         <h1>The 250MB spinner</h1>
         <p class="article-subtitle">How one loading animation killed a server, and what that says about everything</p>
+        <p style="font-size: 0.85rem; color: var(--color-text-secondary);">February 2026</p>
     </header>
 
     <section>
         <p>
             I spent a full day debugging why a browser automation system kept crashing on a remote server.
-            The server had 512MB of RAM. The automation needed to log into EU Login — the European Commission's
-            single sign-on portal — and wait for a two-factor authentication approval.
+            The server had 512MB of RAM. The automation needed to log into EU Login (the European Commission's
+            single sign-on portal) and wait for a two-factor authentication approval.
         </p>
 
         <p>
@@ -67,7 +68,7 @@ Available:              ~230 MB</pre>
         </p>
 
         <p>
-            A different government portal — lighter pages, no 2FA — runs fine on
+            A different government portal with lighter pages and no 2FA runs fine on
             the same server. Same browser, same automation code, same 512MB. The difference is
             what the pages demand from the machine rendering them.
         </p>
@@ -93,8 +94,8 @@ redirect(callbackUrl);</pre>
 
         <p>
             Five lines. Zero rendering. An HTTP client can do this in under a megabyte of memory.
-            But because it's wrapped in a full web application — because that's how everything
-            gets built now — it costs 250MB and a Chromium process tree to accomplish.
+            But because it's wrapped in a full web application, because that's how everything
+            gets built now, it costs 250MB and a Chromium process tree to accomplish.
         </p>
 
         <p>
@@ -120,8 +121,8 @@ redirect(callbackUrl);</pre>
         </p>
 
         <p>
-            This isn't about EU Login specifically. They're not worse than average. That's the
-            point. They <em>are</em> average. This is what average looks like now.
+            EU Login isn't special here. They're not worse than average.
+            They <em>are</em> average. This is what average looks like now.
         </p>
 
         <p>
@@ -152,8 +153,8 @@ redirect(callbackUrl);</pre>
         </p>
 
         <p>
-            This is recomposition — taking existing systems and combining them in ways their
-            creators didn't intend. It's how most useful software actually gets built. Glue code,
+            This is recomposition: taking existing systems and combining them in ways their
+            creators didn't intend. It's how most useful software gets built. Glue code,
             adapters, automations, integrations. The messy work of making things talk to each other.
         </p>
 
@@ -166,8 +167,8 @@ redirect(callbackUrl);</pre>
 
         <p>
             If that login page were a lightweight form that posted credentials and polled a
-            status endpoint — if it did what it <em>does</em> without the overhead of what
-            it <em>is</em> — I wouldn't need Chromium at all. An HTTP client would handle the
+            status endpoint, doing what it <em>does</em> without the overhead of what
+            it <em>is</em>, I wouldn't need Chromium at all. An HTTP client would handle the
             entire flow. My server could be a 256MB VPS running a single binary. The whole
             automation layer could be a Go program or a shell script.
         </p>
@@ -184,7 +185,7 @@ redirect(callbackUrl);</pre>
 
         <p>
             100 Rabbits build creative tools on a sailboat with solar power.
-            Their constraint — no reliable power, no reliable internet — produces software
+            Their constraints (no reliable power, no reliable internet) produce software
             that does real work in kilobytes. Not because small is ideologically
             pure. Because small is what fits.
         </p>
@@ -192,15 +193,14 @@ redirect(callbackUrl);</pre>
         <p>
             The modern web has the opposite constraint: functionally unlimited resources.
             Bandwidth is cheap. RAM is cheap. Storage is cheap. So we spend all of it, on
-            everything, always. And it works — until someone tries to reuse your output in
+            everything, always. And it works, until someone tries to reuse your output in
             a context you didn't expect.
         </p>
 
         <p>
             A page that renders in 2MB can be automated by anything. A page that renders in
-            250MB can only be automated by a full browser engine. The lighter system is more
-            composable. More reusable. More adaptable. More <em>alive</em> in the ecosystem
-            of other software.
+            250MB can only be automated by a full browser engine. The lighter system is easier
+            to reuse and compose. More <em>alive</em> in the ecosystem of other software.
         </p>
 
         <p>
@@ -226,19 +226,17 @@ redirect(callbackUrl);</pre>
 
         <p>
             Every framework-heavy page, every client-rendered form, every 250MB spinner
-            is a small tax on composability. On the ability to reuse, to automate, to
-            integrate, to run on modest hardware, to exist outside the assumptions of
-            the original developer.
+            is a small tax on everyone who wants to reuse it, automate it, or run it
+            on modest hardware.
         </p>
 
         <p>
             You won't feel it if you only ever consume your own output. But the moment
-            someone else tries to build on top of what you built — the moment your
-            system becomes a component in someone else's system — they'll feel it.
+            someone else tries to build on top of what you built, they'll feel it.
         </p>
 
         <p>
-            Build light. Not for ideology. For everyone downstream.
+            Build light. For everyone downstream.
         </p>
     </section>
 
@@ -246,7 +244,7 @@ redirect(callbackUrl);</pre>
         <p>From production debugging, February 2026.</p>
         <p>Related:
             <a href="/sailboat-test/">The sailboat test</a>,
-            <a href="/optimization-through-removal/">Optimization through removal</a>,
+            <a href="/database-first-debugging/">Database-first debugging</a>,
             <a href="/steampunk-engineering/">Steampunk engineering</a>
         </p>
     </footer>

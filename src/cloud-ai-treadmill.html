@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: Getting Off the Cloud AI Treadmill - qry.zone
+title: Getting off the cloud AI treadmill - qry.zone
 description: How to reduce dependency on paid AI without losing what makes it useful
 footerPunchline: "owns the weights"
 explore: true
@@ -10,9 +10,9 @@ exploreTags:
   - permacomputing
 status: seedling
 connections:
-  - "Steampunk Engineering"
-  - "Local AI Economics"
-  - "Permacomputing Microstudio"
+  - "Steampunk engineering"
+  - "Local AI economics"
+  - "Permacomputing microstudio"
   - "uroboro"
   - "wherewasi"
 firstCreated: 2026-02-20
@@ -26,12 +26,14 @@ lastUpdated: 2026-02-20
       <a href="/explore/" style="color: var(--color-accent); text-decoration: none; margin-bottom: var(--space-md); display: inline-block">
         &larr; Back to Explore
       </a>
+      <span class="status-badge status-seedling">seedling</span>
       <h1 style="font-size: 2rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
-        Getting Off the Cloud AI Treadmill
+        Getting off the cloud AI treadmill
       </h1>
       <p style="font-size: 1.1rem; color: var(--color-text-secondary); margin-bottom: var(--space-lg)">
         How to reduce dependency on paid AI without losing what makes it useful
       </p>
+      <p style="font-size: 0.85rem; color: var(--color-text-secondary);">February 2026</p>
     </div>
 
     <section style="margin-bottom: var(--space-xxl)">
@@ -45,7 +47,7 @@ lastUpdated: 2026-02-20
         I hit my Claude token ceiling mid-refactor and had to stop coding. Not because the problem was hard. Because the meter ran out. That's a dependency, not a tool.
       </p>
       <p style="margin-bottom: var(--space-md)">
-        The answer isn't going fully local. Not yet &mdash; local models can't match frontier reasoning for complex architecture work. The answer is being honest about what actually needs cloud capabilities and what doesn't.
+        The answer isn't going fully local. Not yet. Local models can't match frontier reasoning for complex architecture work. The answer is being honest about what actually needs cloud capabilities and what doesn't.
       </p>
     </section>
 
@@ -57,10 +59,10 @@ lastUpdated: 2026-02-20
         Most AI tasks don't need GPT-4. They need "good enough, fast, and available."
       </p>
       <p style="margin-bottom: var(--space-md)">
-        I run code completion locally because it needs to be instant and private. I run documentation generation locally because a 7B model handles it fine and I don't want my project notes on someone else's server. I use <a href="https://github.com/QRY91/wherewasi" style="color: var(--color-accent)">wherewasi</a> for context recovery when I switch between projects &mdash; that's a local operation, no reason to phone home for it.
+        I run code completion locally because it needs to be instant and private. I run documentation generation locally because a 7B model handles it fine and I don't want my project notes on someone else's server. I use <a href="https://github.com/QRY91/wherewasi" style="color: var(--color-accent)">wherewasi</a> for context recovery when I switch between projects. That's a local operation, no reason to phone home for it.
       </p>
       <p style="margin-bottom: var(--space-md)">
-        I send architecture questions to Claude because a local model can't hold the whole system in its head the way a frontier model can. I use cloud for novel problems that need broad knowledge &mdash; the kind of thing where you'd otherwise spend two hours reading documentation. That's maybe 20% of my actual AI interactions.
+        I send architecture questions to Claude because a local model can't hold the whole system in its head the way a frontier model can. I use cloud for novel problems that need broad knowledge, the kind of thing where you'd otherwise spend two hours reading documentation. That's maybe 20% of my actual AI interactions.
       </p>
       <p style="margin-bottom: var(--space-md)">
         A fast local model at infinite availability beats a better model you're rationing. Especially for the stuff that's mostly pattern-matching anyway.
@@ -69,13 +71,13 @@ lastUpdated: 2026-02-20
 
     <section style="margin-bottom: var(--space-xxl)">
       <h2 style="font-size: 1.3rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
-        What local actually looks like
+        What local looks like
       </h2>
       <p style="margin-bottom: var(--space-md)">
-        I built <a href="https://www.uroboro.dev/" style="color: var(--color-accent)">uroboro</a> to capture development decisions as I make them. It hooks into git commits &mdash; every commit message gets tagged, categorized, and indexed in a local SQLite database. No cloud round-trip, no API cost, no privacy leak. The AI processing happens on my machine through Ollama.
+        I built <a href="https://www.uroboro.dev/" style="color: var(--color-accent)">uroboro</a> to capture development decisions as I make them. It hooks into git commits. Every commit message gets tagged, categorized, and indexed in a local SQLite database. No cloud round-trip, no API cost, no privacy leak. The AI processing happens on my machine through Ollama.
       </p>
       <p style="margin-bottom: var(--space-md)">
-        Context switching used to cost me 20 minutes every time I jumped between projects. Wherewasi snapshots project state when I leave &mdash; what I was working on, what's next, what's blocking &mdash; and restores it when I come back. All local. All instant.
+        Context switching used to cost me 20 minutes every time I jumped between projects. Wherewasi snapshots project state when I leave (what I was working on, what's next, what's blocking) and restores it when I come back. All local. All instant.
       </p>
       <p style="margin-bottom: var(--space-md)">
         <a href="https://github.com/QRY91/sjiek" style="color: var(--color-accent)">Sjiek</a> automates git diff to clipboard. Tiny tool. But it eliminated the copy-paste friction between my terminal and AI conversations, which turned out to be the thing actually slowing me down.
@@ -105,7 +107,7 @@ lastUpdated: 2026-02-20
         What goes wrong
       </h2>
       <p style="margin-bottom: var(--space-md)">
-        Local models are worse at complex reasoning. That's just true. When I need the AI to think about system design across five interacting services, local doesn't cut it. That's fine &mdash; that's why the cloud 20% exists. The mistake is trying to force local where it doesn't work, then concluding local doesn't work at all.
+        Local models are worse at complex reasoning. That's just true. When I need the AI to think about system design across five interacting services, local doesn't cut it. That's fine. That's what the cloud 20% is for. The mistake is trying to force local where it doesn't work, then concluding local doesn't work at all.
       </p>
       <p style="margin-bottom: var(--space-md)">
         Setup isn't trivial. Ollama makes it manageable, but you're still configuring model selection, managing disk space, tuning context lengths. It's systems work. If you don't enjoy systems work, this path will annoy you.

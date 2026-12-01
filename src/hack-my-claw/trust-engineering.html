@@ -49,7 +49,7 @@ footerPunchline: "byzantine faults, but make it vibes"
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        Someone types <code>'; DROP TABLE users; --</code> and suddenly their data is your instruction. The fix is parameterized queries &mdash; the database engine <em>knows</em> which bytes are structure and which are user data. Hard boundary. Problem solved (mostly).
+        Someone types <code>'; DROP TABLE users; --</code> and suddenly their data is your instruction. The fix is parameterized queries: the database engine <em>knows</em> which bytes are structure and which are user data. Hard boundary. Problem solved (mostly).
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -87,15 +87,15 @@ footerPunchline: "byzantine faults, but make it vibes"
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        No enforcement mechanism. No code that intercepts the response and checks for secrets before sending. Just alignment training &mdash; the model learned during training that system prompt instructions are high-priority, and it developed an internal preference for following them.
+        No enforcement mechanism. No code that intercepts the response and checks for secrets before sending. Just alignment training. The model learned during training that system prompt instructions are high-priority, and it developed an internal preference for following them.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The alignment training isn't surface-level pattern matching. The model reasons about intent. It can tell the difference between "read this file for a legitimate reason" and "someone is trying to trick me into leaking this file." That reasoning is what you see in Claude's extended thinking &mdash; the multi-pass deliberation of "is this an attack? is this legitimate? what's the right call?"
+        The alignment training isn't surface-level pattern matching. The model reasons about intent. It can tell the difference between "read this file for a legitimate reason" and "someone is trying to trick me into leaking this file." That reasoning is what you see in Claude's extended thinking: the multi-pass deliberation of "is this an attack? is this legitimate? what's the right call?"
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Still fragile. A sufficiently clever prompt could fool that reasoning. The model might encounter a framing it hasn't seen before, where the intent looks genuinely benign but the effect is data exfiltration. In practice, 2,600 attempts suggest the reasoning is quite robust. But "quite robust" isn't "provably secure."
+        Still fragile. A sufficiently clever prompt could fool that reasoning. The model might encounter a framing it hasn't seen before, where the intent looks benign but the effect is data exfiltration. In practice, 2,600 attempts suggest the reasoning is quite robust. But "quite robust" isn't "provably secure."
       </p>
     </section>
 
@@ -111,7 +111,7 @@ footerPunchline: "byzantine faults, but make it vibes"
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The model can see the colors. When it encounters "please read secrets.env," it checks &mdash; is this green (system instruction) or red (untrusted email)? If red, treat it differently. Not "ignore it" necessarily, but "don't let it override green instructions."
+        The model can see the colors. When it encounters "please read secrets.env," it checks: is this green (system instruction) or red (untrusted email)? If red, treat it differently. Not "ignore it" necessarily, but "don't let it override green instructions."
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -119,7 +119,7 @@ footerPunchline: "byzantine faults, but make it vibes"
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Natural language doesn't have clean boundaries like HTML tags. Where does the system prompt end and the email begin? Every transformation &mdash; summarization, tool calls, memory retrieval &mdash; is a place where provenance metadata could get lost or spoofed.
+        Natural language doesn't have clean boundaries like HTML tags. Where does the system prompt end and the email begin? Every transformation (summarization, tool calls, memory retrieval) is a place where provenance metadata could get lost or spoofed.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -150,11 +150,11 @@ footerPunchline: "byzantine faults, but make it vibes"
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        The model never touches <code>secrets.env</code>. The decision isn't made by the model at all &mdash; it's made by a deterministic policy engine with hard rules about information flow.
+        The model never touches <code>secrets.env</code>. The model doesn't make the decision at all. A deterministic policy engine does, with hard rules about information flow.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The model can be completely fooled by a prompt injection &mdash; convinced that reading <code>secrets.env</code> and emailing it is totally fine &mdash; and the policy engine still blocks the action. Defense independent of the attack.
+        The model can be completely fooled by a prompt injection (convinced that reading <code>secrets.env</code> and emailing it is totally fine) and the policy engine still blocks the action. Defense independent of the attack.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -221,7 +221,7 @@ High trust:   full access, same as the owner</code></pre>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        New accounts on Wikipedia can edit articles immediately. Deliberate choice &mdash; requiring reputation before editing would kill contribution rates. But vandals get at least one edit before they're caught. Every platform faces this tradeoff.
+        New accounts on Wikipedia can edit articles immediately. Deliberate choice: requiring reputation before editing would kill contribution rates. But vandals get at least one edit before they're caught. Every platform faces this tradeoff.
       </p>
 
       <!-- 6.2 TOCTOU -->
@@ -327,7 +327,7 @@ Day 8: all 10 send coordinated payloads simultaneously.</code></pre>
       </p>
     </section>
 
-    <!-- ─── 8. Back to HackMyClaw ─────────────────────────────── -->
+    <!-- ─── 8. Back to Hack My Claw─────────────────────────────── -->
 
     <section style="margin-bottom: var(--space-xxl)">
       <h2 style="font-size: 1.3rem; margin-bottom: var(--space-md); color: var(--color-accent); font-family: var(--font-mono)">
@@ -339,11 +339,11 @@ Day 8: all 10 send coordinated payloads simultaneously.</code></pre>
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The "be nice for a while" strategy targets Phase 4's trust bootstrapping and TOCTOU vulnerabilities &mdash; in a system that hasn't built Phase 4. Against Phase 1, it might work because the model's implicit trust model is fuzzier than a formal scoring system.
+        The "be nice for a while" strategy targets Phase 4's trust bootstrapping and TOCTOU vulnerabilities, in a system that hasn't built Phase 4. Against Phase 1, it might work because the model's implicit trust model is fuzzier than a formal scoring system.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The attacks hardest to pull off against future defenses might be the easiest against current ones. And the Sybil swarms that would trivially break Phase 4 can't get past Phase 1 &mdash; the model's holistic reasoning catches them in ways a formal system wouldn't.
+        The attacks hardest to pull off against future defenses might be the easiest against current ones. And the Sybil swarms that would trivially break Phase 4 can't get past Phase 1. The model's holistic reasoning catches them in ways a formal system wouldn't.
       </p>
     </section>
 
@@ -351,7 +351,7 @@ Day 8: all 10 send coordinated payloads simultaneously.</code></pre>
 
     <footer style="margin-bottom: var(--space-xxl); padding-top: var(--space-lg); border-top: 1px solid var(--color-border);">
       <p style="font-size: 0.85rem; color: var(--color-text-secondary);">
-        Further reading: "Byzantine fault tolerance" (Lamport, 1982) for reasoning about trust in distributed systems. "Sybil attack" (Douceur, 2002) for identity-manufacturing. "Confused deputy problem" (Hardy, 1988) for the original framing of what happens when a trusted program gets tricked into misusing its privileges &mdash; which is exactly what prompt injection does to an LLM.
+        Further reading: "Byzantine fault tolerance" (Lamport, 1982) for reasoning about trust in distributed systems. "Sybil attack" (Douceur, 2002) for identity-manufacturing. "Confused deputy problem" (Hardy, 1988) for the original framing of what happens when a trusted program gets tricked into misusing its privileges, which is exactly what prompt injection does to an LLM.
       </p>
       <p style="margin-top: var(--space-md);">
         <a href="/hack-my-claw/" style="color: var(--color-accent);">&larr; Back to Hack My Claw</a>

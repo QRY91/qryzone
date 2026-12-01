@@ -182,7 +182,7 @@ description: What 534 uroboro captures reveal about coding patterns
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        This page analyzes 534 captures from the last 90 days across 9 projects. Not all are decisions &mdash; some are blockers, questions, and general captures. But the decisions are the richest signal. They show what was chosen, what was rejected, and why.
+        This page analyzes 534 captures from the last 90 days across 9 projects. Not all are decisions. Some are blockers, questions, and general captures. But the decisions are the richest signal. They show what was chosen, what was rejected, and why.
       </p>
 
       <div class="stat-grid">
@@ -298,7 +298,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          The interesting pattern here is the willingness to reverse. The FractalNode tree was built, then torn out when a simpler model proved sufficient. Mutable shared state was refactored to parameterized statelessness. The aesthetic is "notice when the model is more complex than the problem requires" &mdash; and then simplify.
+          The interesting pattern here is the willingness to reverse. The FractalNode tree was built, then torn out when a simpler model proved sufficient. Mutable shared state was refactored to parameterized statelessness. The aesthetic is "notice when the model is more complex than the problem requires", then simplify.
         </p>
       </div>
     </section>
@@ -388,7 +388,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          Follow the grain of the existing system. When a theoretically cleaner approach conflicts with how the framework actually behaves, the pragmatic path wins. This applies to file formats, template inheritance, routing conventions &mdash; the system you have constrains the system you want. Attempting clean abstractions that the framework doesn't support is a waste of effort.
+          Follow the grain of the existing system. When a theoretically cleaner approach conflicts with how the framework actually behaves, the pragmatic path wins. This applies to file formats, template inheritance, routing conventions. The system you have constrains the system you want. Attempting clean abstractions that the framework doesn't support is a waste of effort.
         </p>
       </div>
     </section>
@@ -431,7 +431,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          Defaults at the balance point of extremes. Ship with documented imprecision rather than block on perfect data. The critical qualifier is "documented" &mdash; acknowledged limitations are fine, silent inaccuracies are not. This applies to scoring heuristics, tool descriptions, and any claim made in writing.
+          Defaults at the balance point of extremes. Ship with documented imprecision rather than block on perfect data. The critical qualifier is "documented". Acknowledged limitations are fine, silent inaccuracies are not. This applies to scoring heuristics, tool descriptions, and any claim made in writing.
         </p>
       </div>
     </section>
@@ -466,7 +466,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          First release is intentionally broad to discover what the pattern actually looks like in the wild. Then tighten based on observed false positives. The captures record both directions and both failure modes. This is how the prompt-profile classifier itself evolved &mdash; from 50.7% imperative detection down to 16.5% as the heuristics got sharper.
+          First release is intentionally broad to discover what the pattern actually looks like in the wild. Then tighten based on observed false positives. The captures record both directions and both failure modes. This is how the prompt-profile classifier itself evolved, from 50.7% imperative detection down to 16.5% as the heuristics got sharper.
         </p>
       </div>
     </section>
@@ -501,7 +501,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          Prefer testing against real systems over mocks when feasible. Mocks are a last resort, not a default. And when planning implementation order, choose the sequence that unblocks testability earliest &mdash; even if it means building feature B before feature A.
+          Prefer testing against real systems over mocks when feasible. Mocks are a last resort, not a default. And when planning implementation order, choose the sequence that unblocks testability earliest, even if it means building feature B before feature A.
         </p>
       </div>
     </section>
@@ -514,7 +514,7 @@ description: What 534 uroboro captures reveal about coding patterns
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        Rewriting from scratch is not the default. But when architectures are genuinely incompatible, incremental migration creates more adapter code than the rewrite would produce.
+        Rewriting from scratch is not the default. But when architectures are incompatible, incremental migration creates more adapter code than the rewrite would produce.
       </p>
 
       <div class="decision-card">
@@ -528,7 +528,7 @@ description: What 534 uroboro captures reveal about coding patterns
       <div class="insight-box">
         <div class="insight-label">Rule</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          Rewrite when the constraints are genuinely incompatible &mdash; wrong database bindings, wrong UI paradigm, wrong schema. The test isn't "could we migrate?" but "would the migration code be more complex than the new implementation?" When the answer is yes, start clean.
+          Rewrite when the constraints are incompatible: wrong database bindings, wrong UI paradigm, wrong schema. The test isn't "could we migrate?" but "would the migration code be more complex than the new implementation?" When the answer is yes, start clean.
         </p>
       </div>
     </section>
@@ -574,7 +574,7 @@ description: What 534 uroboro captures reveal about coding patterns
         </div>
         <div class="pattern-card">
           <h4>Rewriting</h4>
-          <p>Only when architectures are genuinely incompatible. Migration code &gt; new code = rewrite.</p>
+          <p>Only when architectures are incompatible. Migration code &gt; new code = rewrite.</p>
         </div>
       </div>
     </section>
@@ -586,11 +586,11 @@ description: What 534 uroboro captures reveal about coding patterns
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        No captures mention guard clauses, early returns, error wrapping conventions, or naming patterns. These are the things that happen on autopilot &mdash; too obvious to record as decisions because they were never questioned. The absence is itself data: it maps the boundary between deliberate choices and internalized defaults.
+        No captures mention guard clauses, early returns, error wrapping conventions, or naming patterns. These are the things that happen on autopilot, too obvious to record as decisions because they were never questioned. The absence is itself data: it maps the boundary between deliberate choices and internalized defaults.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The uroboro decision trail captures what was contested, not what was assumed. A complete style profile would need both &mdash; the conscious decisions from the trail plus the unconscious patterns from git diffs. That's what the <a href="/distilling-style/">distill command's correlation feature</a> is designed to bridge.
+        The uroboro decision trail captures what was contested, not what was assumed. A complete style profile would need both: the conscious decisions from the trail plus the unconscious patterns from git diffs. That's what the <a href="/distilling-style/">distill command's correlation feature</a> is designed to bridge.
       </p>
     </section>
 
