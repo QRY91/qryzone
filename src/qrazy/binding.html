@@ -192,7 +192,7 @@ while (walker.nextNode()) {
 }</code></pre>
 
         <p>
-            qrazy uses this to walk each <code>q-data</code> scope, collecting all bindable elements. We also skip nested <code>q-data</code> scopes—they get their own state.
+            qrazy uses this to walk each <code>q-data</code> scope, collecting all bindable elements. We also skip nested <code>q-data</code> scopes; they get their own state.
         </p>
     </section>
 
@@ -219,7 +219,7 @@ evaluate('name.toUpperCase()', { name: 'alice' });  // → 'ALICE'</code></pre>
         </p>
 
         <div class="callout warning">
-            <strong>Security note:</strong> This uses <code>eval</code>-like behavior. It's safe here because the expressions come from your own HTML—same-origin code. Never evaluate user-provided strings this way.
+            <strong>Security note:</strong> This uses <code>eval</code>-like behavior. It's safe here because the expressions come from your own HTML: same-origin code. Never evaluate user-provided strings this way.
         </div>
     </section>
 
@@ -240,7 +240,7 @@ evaluate('name.toUpperCase()', { name: 'alice' });  // → 'ALICE'</code></pre>
             In qrazy's current design: <strong>no</strong>. Each <code>q-data</code> scope is independent. The inner div only sees <code>count</code>, not <code>theme</code>.
         </p>
         <p>
-            This is a simplification. Alpine supports scope inheritance. Vue has provide/inject. For qrazy, we kept it simple—one scope, one state object.
+            This is a simplification. Alpine supports scope inheritance. Vue has provide/inject. For qrazy, we kept it simple: one scope, one state object.
         </p>
     </section>
 
@@ -279,7 +279,7 @@ evaluate('name.toUpperCase()', { name: 'alice' });  // → 'ALICE'</code></pre>
 });</code></pre>
 
         <p>
-            This is "coarse-grained" reactivity—any change triggers all updaters. Fine-grained systems (like Solid) track dependencies per-expression so they only run affected updaters.
+            This is "coarse-grained" reactivity: any change triggers all updaters. Fine-grained systems (like Solid) track dependencies per-expression so they only run affected updaters.
         </p>
     </section>
 

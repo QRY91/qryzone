@@ -9,7 +9,7 @@ exploreTags:
   - local-first
 status: seedling
 connections:
-  - "Convergent Evolution in Personal AI Tooling"
+  - "Convergent evolution in personal AI tooling"
   - "uroboro"
   - "Recursive mirror"
 firstCreated: 2026-02-17
@@ -35,7 +35,7 @@ lastUpdated: 2026-02-17
 
     <section style="margin-bottom: var(--space-xxl)">
       <p style="margin-bottom: var(--space-md)">
-        You write code for months. Years. Decisions accumulate. You start preferring guard clauses over nested ifs. You extract functions at a certain threshold. You name things a certain way, handle errors a certain way, structure files a certain way. These patterns stay implicit &mdash; lodged in muscle memory and scattered across thousands of commits. You couldn't write them down if someone asked.
+        You write code for months. Years. Decisions accumulate. You start preferring guard clauses over nested ifs. You extract functions at a certain threshold. You name things a certain way, handle errors a certain way, structure files a certain way. These patterns stay implicit, lodged in muscle memory and scattered across thousands of commits. You couldn't write them down if someone asked.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -43,7 +43,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        What if you could extract these patterns from evidence? Not introspect and guess &mdash; actually mine the data?
+        What if you could extract these patterns from evidence? Not introspect and guess. Actually mine the data?
       </p>
     </section>
 
@@ -57,7 +57,7 @@ lastUpdated: 2026-02-17
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        They answer different questions. Distill asks: how do you write code? Prompt-profile asks: how do you talk to AI? Together they build a picture of how you actually work &mdash; from evidence, not self-report.
+        They answer different questions. Distill asks: how do you write code? Prompt-profile asks: how do you talk to AI? Together they build a picture of how you work, from evidence instead of self-report.
       </p>
     </section>
 
@@ -67,11 +67,11 @@ lastUpdated: 2026-02-17
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The distill command looks for commits where you cared about code quality. Not every commit &mdash; specifically the ones where you refactored, simplified, extracted, renamed, restructured. The signal commits. It matches against commit messages using a regex that catches words like <code>refactor</code>, <code>simplify</code>, <code>extract</code>, <code>consolidate</code>, <code>decompose</code>, <code>decouple</code>. If you bothered to describe what you were doing with those words, you were making a deliberate style choice.
+        The distill command looks for commits where you cared about code quality. Not every commit. Specifically the ones where you refactored, simplified, extracted, renamed, restructured. The signal commits. It matches against commit messages using a regex that catches words like <code>refactor</code>, <code>simplify</code>, <code>extract</code>, <code>consolidate</code>, <code>decompose</code>, <code>decouple</code>. If you bothered to describe what you were doing with those words, you were making a deliberate style choice.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        For each matching commit, it extracts the full unified diff (capped at 50KB), the files touched, a language detection from file extensions, and diff stats. It also pulls in any uroboro captures you made &mdash; decisions, blockers, questions &mdash; and optionally correlates them: if a capture was recorded within 30 minutes of a git commit, they're linked. Intent meets implementation.
+        For each matching commit, it extracts the full unified diff (capped at 50KB), the files touched, a language detection from file extensions, and diff stats. It also pulls in any uroboro captures you made (decisions, blockers, questions) and optionally correlates them: if a capture was recorded within 30 minutes of a git commit, they're linked. Intent meets implementation.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -85,7 +85,7 @@ correlated 12 pairs (30min window)
 total: 130 records → stdout{% endhighlight %}
 
       <p style="margin-bottom: var(--space-md)">
-        47 commits out of however many hundreds. That filtering matters. If you fed your entire git history to an LLM and asked for style patterns, you'd get noise. The commits where you explicitly cleaned up, restructured, simplified &mdash; those are the ones where your aesthetic preferences are visible. The diff between "before" and "after" in a refactoring commit is a direct statement about what you consider better.
+        47 commits out of however many hundreds. That filtering matters. If you fed your entire git history to an LLM and asked for style patterns, you'd get noise. The commits where you explicitly cleaned up, restructured, simplified. Those are the ones where your aesthetic preferences are visible. The diff between "before" and "after" in a refactoring commit is a direct statement about what you consider better.
       </p>
     </section>
 
@@ -95,7 +95,7 @@ total: 130 records → stdout{% endhighlight %}
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Prompt-profile does something different. It reads every Claude Code session on your machine &mdash; the JSONL files that record each conversation &mdash; and extracts every user prompt. Then it classifies them. Is this an imperative ("fix the auth bug")? A question ("why is this returning nil?")? Does it reference a file path? Does it contain a code block? It strips out injected system content, filters noise, and computes stats across your entire usage history.
+        Prompt-profile does something different. It reads every Claude Code session on your machine (the JSONL files that record each conversation) and extracts every user prompt. Then it classifies them. Is this an imperative ("fix the auth bug")? A question ("why is this returning nil?")? Does it reference a file path? Does it contain a code block? It strips out injected system content, filters noise, and computes stats across your entire usage history.
       </p>
 
       {% highlight "bash" %}$ uroboro prompt-profile --stats
@@ -126,11 +126,11 @@ Active Times
   Peak day:  Tuesday{% endhighlight %}
 
       <p style="margin-bottom: var(--space-md)">
-        There it is. 1,106 prompts since June 2025. Nearly half are questions. My prompts are overwhelmingly short &mdash; 43% under 20 words. I reference file paths in a quarter of messages. I peak on Tuesdays at 14:00. None of this was intentional. All of it is pattern.
+        There it is. 1,106 prompts since June 2025. Nearly half are questions. My prompts are overwhelmingly short: 43% under 20 words. I reference file paths in a quarter of messages. I peak on Tuesdays at 14:00. None of this was intentional. All of it is pattern.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The 42% question rate was the surprise. I thought I mostly gave commands. Turns out I ask nearly as often as I direct. "Why is this failing?" and "what does this function do?" almost as frequent as "fix this" and "add that." The data says I use Claude as much for understanding as for execution. That changes how you'd optimize a system prompt for my usage &mdash; it needs to be good at explanation, not just task completion.
+        The 42% question rate was the surprise. I thought I mostly gave commands. Turns out I ask nearly as often as I direct. "Why is this failing?" and "what does this function do?" almost as frequent as "fix this" and "add that." The data says I use Claude as much for understanding as for execution. That changes how you'd optimize a system prompt for my usage. It needs to be good at explanation as well as task completion.
       </p>
     </section>
 
@@ -140,7 +140,7 @@ Active Times
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The real use case is combining both outputs. Your code style distillation tells a sub-agent how you write code &mdash; naming conventions, error handling patterns, when you extract functions, how you structure files. Your prompt profile tells it how you communicate &mdash; short directives, frequent questions, file path references. Together they form a developer profile that can be injected as system prompt context.
+        The real use case is combining both outputs. Your code style distillation tells a sub-agent how you write code: naming conventions, error handling patterns, when you extract functions, how you structure files. Your prompt profile tells it how you communicate: short directives, frequent questions, file path references. Together they form a developer profile that can be injected as system prompt context.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -162,7 +162,7 @@ Active Times
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>Extraction</strong> is the mechanical part. Git log with regex filtering produces style-signal commits. The uroboro database produces decisions, blockers, questions &mdash; the intentional captures. Prompt-profile reads Claude Code session files and classifies every user message. All outputs are JSONL: one JSON object per line, streamable, composable.
+        <strong>Extraction</strong> is the mechanical part. Git log with regex filtering produces style-signal commits. The uroboro database produces decisions, blockers, questions: the intentional captures. Prompt-profile reads Claude Code session files and classifies every user message. All outputs are JSONL: one JSON object per line, streamable, composable.
       </p>
 
       {% highlight "bash" %}$ ./scripts/distill-multi.sh --days 90 --correlate \
@@ -181,7 +181,7 @@ wrote manifest-2026-02-17.json{% endhighlight %}
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        <strong>Analysis</strong> is where the LLM comes in. The included <code>style-analysis-prompt.md</code> instructs Claude to inventory the records, analyze naming patterns, structure preferences, error handling, abstraction thresholds, and testing patterns from the git extracts. It cross-references with uro captures to find places where intent (the decision record) aligns with implementation (the commit diff). Correlated pairs are the strongest signal &mdash; you said why you were doing something, and the diff shows what you did.
+        <strong>Analysis</strong> is where the LLM comes in. The included <code>style-analysis-prompt.md</code> instructs Claude to inventory the records, analyze naming patterns, structure preferences, error handling, abstraction thresholds, and testing patterns from the git extracts. It cross-references with uro captures to find places where intent (the decision record) aligns with implementation (the commit diff). Correlated pairs are the strongest signal. You said why you were doing something, and the diff shows what you did.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -199,15 +199,15 @@ wrote manifest-2026-02-17.json{% endhighlight %}
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The length distribution is lopsided toward brevity. 43.6% of my prompts are under 20 words. Another 39.6% are 20-100 words. Only 2.2% exceed 500 words. I'm terse. When I write long prompts, they tend to contain code blocks or detailed plans &mdash; the 9.4% code block rate correlates with the longer messages. My default mode is short directive or short question.
+        The length distribution is lopsided toward brevity. 43.6% of my prompts are under 20 words. Another 39.6% are 20-100 words. Only 2.2% exceed 500 words. I'm terse. When I write long prompts, they tend to contain code blocks or detailed plans. The 9.4% code block rate correlates with the longer messages. My default mode is short directive or short question.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        50.7% imperative, 42% questions. Nearly balanced. The imperative detection checks for verbs like <code>fix</code>, <code>add</code>, <code>implement</code>, <code>refactor</code>, <code>run</code>, <code>test</code> at the start of a message, plus directive phrases like "can you" and "let's." The question detection looks for question marks and question-starting words. Some messages are both &mdash; "can you fix this?" registers as both imperative and question. The near-balance means I alternate between directing and understanding. Not one mode. A conversation.
+        50.7% imperative, 42% questions. Nearly balanced. The imperative detection checks for verbs like <code>fix</code>, <code>add</code>, <code>implement</code>, <code>refactor</code>, <code>run</code>, <code>test</code> at the start of a message, plus directive phrases like "can you" and "let's." The question detection looks for question marks and question-starting words. Some messages are both: "can you fix this?" registers as both imperative and question. The near-balance means I alternate between directing and understanding. Not one mode. A conversation.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        25.9% of prompts reference file paths. That's high. It means I'm constantly pointing at specific locations in the codebase rather than describing things abstractly. "Look at <code>internal/distill/git.go</code>" rather than "look at the git extraction code." Direct reference over description. This tracks with the short prompt length &mdash; a file path does a lot of contextual work in few characters.
+        25.9% of prompts reference file paths. That's high. It means I'm constantly pointing at specific locations in the codebase rather than describing things abstractly. "Look at <code>internal/distill/git.go</code>" rather than "look at the git extraction code." Direct reference over description. This tracks with the short prompt length. A file path does a lot of contextual work in few characters.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -360,11 +360,11 @@ wrote manifest-2026-02-17.json{% endhighlight %}
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The speculative use: cross-project consistency. Run distill across all your repos and the style guide reflects your actual cross-project patterns, not the conventions of any single codebase. If you consistently use early returns across Go, Python, and TypeScript, that shows up. If you handle errors differently per language, that shows up too. The tool doesn't prescribe &mdash; it describes.
+        The speculative use: cross-project consistency. Run distill across all your repos and the style guide reflects your actual cross-project patterns, not the conventions of any single codebase. If you consistently use early returns across Go, Python, and TypeScript, that shows up. If you handle errors differently per language, that shows up too. The tool describes. It doesn't prescribe.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        All of this runs locally. No data leaves your machine unless you choose to send the JSONL to an API. The extraction reads files on disk &mdash; git repos, SQLite databases, Claude Code session logs. The analysis can run through a local model if you want. The <a href="/convergent-evolution-personal-ai/">same local-first constraint</a> that shaped uroboro's architecture applies here.
+        All of this runs locally. No data leaves your machine unless you choose to send the JSONL to an API. The extraction reads files on disk: git repos, SQLite databases, Claude Code session logs. The analysis can run through a local model if you want. The <a href="/convergent-evolution-personal-ai/">same local-first constraint</a> that shaped uroboro's architecture applies here.
       </p>
     </section>
 

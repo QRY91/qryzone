@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ title | default("qry.zone") }}</title>
     <meta name="description" content="{{ description | default("zone of creation, learning, and query.") }}">
+    <meta property="og:site_name" content="qry.zone">
+    <meta property="og:type" content="{{ 'website' if page.url == '/' else 'article' }}">
+    <meta property="og:title" content="{{ title | default("qry.zone") | replace(" - qry.zone", "") }}">
+    <meta property="og:description" content="{{ description | default("zone of creation, learning, and query.") }}">
+    <meta property="og:url" content="https://qry.zone{{ page.url }}">
+    <meta property="og:image" content="https://qry.zone{{ ogImage | default("/assets/images/logo_burn.png") }}">
+    <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Atkinson+Hyperlegible+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">

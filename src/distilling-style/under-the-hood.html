@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: Distilling style / Under the hood - qry.zone
-description: How the extraction pipeline actually works
+description: How the extraction pipeline works
 ---
 
 <style>
@@ -232,7 +232,7 @@ description: How the extraction pipeline actually works
         Under the hood
       </h1>
       <p style="font-size: 1.1rem; color: var(--color-text-secondary); margin-bottom: var(--space-lg)">
-        How the extraction pipeline actually works
+        How the extraction pipeline works
       </p>
       <p style="font-size: 0.85rem; color: var(--color-text-secondary);">February 2026</p>
     </div>
@@ -240,7 +240,7 @@ description: How the extraction pipeline actually works
     <!-- Pipeline overview -->
     <section class="ds-section">
       <p style="margin-bottom: var(--space-md)">
-        Both tools &mdash; <code>uroboro distill</code> and <code>uroboro prompt-profile</code> &mdash; follow the same three-stage architecture: extract structured data from local sources, output JSONL, and optionally feed that JSONL to an LLM for synthesis. All source code lives in <a href="https://github.com/QRY91/uroboro" target="_blank" rel="noopener noreferrer">the uroboro repo</a> under <code>internal/distill/</code> and <code>internal/promptprofile/</code>.
+        Both tools (<code>uroboro distill</code> and <code>uroboro prompt-profile</code>) follow the same three-stage architecture: extract structured data from local sources, output JSONL, and optionally feed that JSONL to an LLM for synthesis. All source code lives in <a href="https://github.com/QRY91/uroboro" target="_blank" rel="noopener noreferrer">the uroboro repo</a> under <code>internal/distill/</code> and <code>internal/promptprofile/</code>.
       </p>
 
       <div class="pipeline-flow">
@@ -278,7 +278,7 @@ description: How the extraction pipeline actually works
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Not all commits carry style signal. The distill command uses a 24-term extended regex to find commits where you made deliberate quality choices &mdash; refactoring, simplifying, restructuring. The regex is applied case-insensitive via <code>git log --extended-regexp --grep</code>.
+        Not all commits carry style signal. The distill command uses a 24-term extended regex to find commits where you made deliberate quality choices: refactoring, simplifying, restructuring. The regex is applied case-insensitive via <code>git log --extended-regexp --grep</code>.
       </p>
 
       <div class="regex-breakdown">
@@ -353,7 +353,7 @@ description: How the extraction pipeline actually works
       </div>
 
       <p style="margin-bottom: var(--space-md)">
-        After the regex pre-filter, two hard limits apply. Commits touching more than <strong>20 files</strong> are dropped &mdash; these are typically bulk operations, not deliberate style choices. Diffs are capped at <strong>50KB</strong> and truncated if exceeded. Merge commits are excluded via <code>--no-merges</code>.
+        After the regex pre-filter, two hard limits apply. Commits touching more than <strong>20 files</strong> are dropped. These are typically bulk operations, not deliberate style choices. Diffs are capped at <strong>50KB</strong> and truncated if exceeded. Merge commits are excluded via <code>--no-merges</code>.
       </p>
 
       <div class="insight-box">
@@ -371,7 +371,7 @@ description: How the extraction pipeline actually works
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Both extraction pipelines produce JSONL &mdash; one JSON object per line. Two record types.
+        Both extraction pipelines produce JSONL: one JSON object per line. Two record types.
       </p>
 
       <h3 style="font-size: 1rem; margin-bottom: var(--space-sm); color: var(--color-accent); font-family: var(--font-mono)">
@@ -416,7 +416,7 @@ description: How the extraction pipeline actually works
       </table>
 
       <p style="margin-bottom: var(--space-md)">
-        Language detection maps file extensions to language names. The commit's language is determined by plurality vote &mdash; whichever language has the most files in the commit wins. 17 languages are recognized: Go, Python, TypeScript, JavaScript, Rust, Ruby, Java, C, C++, C#, Shell, SQL, HTML, CSS, YAML, JSON, TOML.
+        Language detection maps file extensions to language names. The commit's language is determined by plurality vote: whichever language has the most files in the commit wins. 17 languages are recognized: Go, Python, TypeScript, JavaScript, Rust, Ruby, Java, C, C++, C#, Shell, SQL, HTML, CSS, YAML, JSON, TOML.
       </p>
     </section>
 
@@ -427,7 +427,7 @@ description: How the extraction pipeline actually works
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Decisions, blockers, and questions always pass through &mdash; they're intentional captures that inherently carry signal. But generic <code>capture</code>-type records are filtered. They only pass if their content contains at least one of these code-related keywords:
+        Decisions, blockers, and questions always pass through. They're intentional captures that inherently carry signal. But generic <code>capture</code>-type records are filtered. They only pass if their content contains at least one of these code-related keywords:
       </p>
 
       <div class="verb-grid">
@@ -513,7 +513,7 @@ func Correlate(git []GitExtract, uro []UroExtract) {
 
       <div class="algo-box">
         <div class="algo-title">Project-blind</div>
-        <div class="algo-detail">Correlation ignores whether the uro capture's project tag matches the git repo. It's purely temporal. This is acknowledged as a simplification &mdash; at milestone 1 scale (hundreds of records, not millions), false correlations are rare enough to not warrant the complexity of project matching.</div>
+        <div class="algo-detail">Correlation ignores whether the uro capture's project tag matches the git repo. It's purely temporal. This is acknowledged as a simplification. At milestone 1 scale (hundreds of records, not millions), false correlations are rare enough to not warrant the complexity of project matching.</div>
       </div>
 
       <div class="algo-box">
@@ -524,7 +524,7 @@ func Correlate(git []GitExtract, uro []UroExtract) {
       <div class="insight-box">
         <div class="insight-label">The signal</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          A correlated pair gives you both the "why" (from the uro decision) and the "what" (from the git diff). The analysis prompt calls these "the richest signal" &mdash; when you have a decision record saying "guard clauses over nested ifs for readability" paired with a diff that shows the actual before/after transformation, you have a concrete, evidenced style rule.
+          A correlated pair gives you both the "why" (from the uro decision) and the "what" (from the git diff). The analysis prompt calls these "the richest signal". When you have a decision record saying "guard clauses over nested ifs for readability" paired with a diff that shows the actual before/after transformation, you have a concrete, evidenced style rule.
         </p>
       </div>
     </section>
@@ -536,7 +536,7 @@ func Correlate(git []GitExtract, uro []UroExtract) {
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        The prompt-profile tool classifies each user message along four dimensions: imperative, question, file reference, and code block. The detection is heuristic &mdash; first-word matching, not semantic analysis.
+        The prompt-profile tool classifies each user message along four dimensions: imperative, question, file reference, and code block. The detection is heuristic: first-word matching, not semantic analysis.
       </p>
 
       <h3 style="font-size: 1rem; margin-bottom: var(--space-sm); color: var(--color-accent); font-family: var(--font-mono)">
@@ -630,7 +630,7 @@ func Correlate(git []GitExtract, uro []UroExtract) {
       <div class="insight-box">
         <div class="insight-label">Edge case</div>
         <p style="margin: 0; font-size: 0.9rem;">
-          "Can you fix this?" registers as both imperative (via "can you" directive phrase) and question (via "can" question starter + "?"). This overlap is intentional &mdash; some messages genuinely are both a request and a question. The <a href="/distilling-style/prompt-anatomy/">prompt anatomy</a> data shows this dual-classification accounts for much of the "other" category.
+          "Can you fix this?" registers as both imperative (via "can you" directive phrase) and question (via "can" question starter + "?"). This overlap is intentional. Some messages are both a request and a question. The <a href="/distilling-style/prompt-anatomy/">prompt anatomy</a> data shows this dual-classification accounts for much of the "other" category.
         </p>
       </div>
 
@@ -787,7 +787,7 @@ wrote extract-manifest.json{% endhighlight %}
 }{% endhighlight %}
 
       <p style="margin-bottom: var(--space-md)">
-        When invoked via MCP (the <code>uro_distill</code> tool), output goes to <code>~/.local/share/uroboro/style-data/</code> with timestamped filenames. Same JSONL format, same schema &mdash; the MCP layer is a thin wrapper over the same Go code.
+        When invoked via MCP (the <code>uro_distill</code> tool), output goes to <code>~/.local/share/uroboro/style-data/</code> with timestamped filenames. Same JSONL format, same schema. The MCP layer is a thin wrapper over the same Go code.
       </p>
     </section>
 

@@ -31,7 +31,7 @@ connections:
             The judge is a model.
         </p>
         <p>
-            At any real scale, you're running an LLM-as-judge: a model that reads the product's output and returns a verdict. The judge has a rubric &mdash; the things to check for &mdash; and a verdict &mdash; pass, fail. You trust the verdicts because you wrote the rubric, and the rubric encodes your standards.
+            At any real scale, you're running an LLM-as-judge: a model that reads the product's output and returns a verdict. The judge has a rubric (the things to check for) and a verdict (pass or fail). You trust the verdicts because you wrote the rubric, and the rubric encodes your standards.
         </p>
         <p>
             Except the judge is a model. It misreads rubrics. It hallucinates rationales. It's slightly biased toward whichever output happens to be listed first. It does the things LLMs do when nobody's watching, and it does them quietly, because the output is just a true/false and a one-line reason.
@@ -48,7 +48,7 @@ connections:
             The validation move.
         </p>
         <p>
-            Hold back a set of outputs humans have already graded &mdash; labeled in advance, by you or whoever owns the product's quality, using the same rubric the judge uses. Run the judge on that set. Compute two numbers.
+            Hold back a set of outputs humans have already graded. Labeled in advance, by you or whoever owns the product's quality, using the same rubric the judge uses. Run the judge on that set. Compute two numbers.
         </p>
         <p>
             <strong>True positive rate.</strong> Of the outputs humans marked as failures, how many did the judge catch? If the judge misses half, the rubric is not operational. It doesn't matter that the judge <em>could</em> identify the failure mode in principle. On real outputs, with the rubric you wrote, it misses half.
@@ -68,13 +68,13 @@ connections:
             When the numbers are bad, the fix is the rubric, not the judge.
         </p>
         <p>
-            This is the part people skip. A bad TPR looks like a judge problem &mdash; the judge is missing things, surely we need a smarter one. Switch to a bigger model. Turn up the temperature. Ask for a confidence score.
+            This is the part people skip. A bad TPR looks like a judge problem. The judge is missing things, surely we need a smarter one. Switch to a bigger model. Turn up the temperature. Ask for a confidence score.
         </p>
         <p>
-            No. If the judge misses failures a human catches, the rubric isn't describing what the human is looking for. A rubric is a compression of human judgment; a compression that loses the main signal is a shadow of a rubric, not a rubric. Read the disagreements. A human marks an output as ungrounded because it invented a procedure name &mdash; the judge passed it because the rubric said "grounded in the customer's question" and the output did mention the customer's topic. "Grounded" is doing too much work. Name the specific failure: <em>invents procedure names that do not appear in source documents.</em> That's what a rubric looks like after the validation loop has pressured it.
+            No. If the judge misses failures a human catches, the rubric isn't describing what the human is looking for. A rubric is a compression of human judgment. Lose the main signal in compression and you're left with decoration. Read the disagreements. A human marks an output as ungrounded because it invented a procedure name. The judge passed it because the rubric said "grounded in the customer's question" and the output did mention the customer's topic. "Grounded" is doing too much work. Name the specific failure: <em>invents procedure names that do not appear in source documents.</em> That's what a rubric looks like after the validation loop has pressured it.
         </p>
         <p>
-            Sometimes what the human was doing isn't rubric-able &mdash; they were using context the judge can't have, like knowledge of a recent incident or an unwritten product norm. That's worth knowing too. It tells you which failure modes belong in a human-in-the-loop stage, not inside a judge.
+            Sometimes what the human was doing isn't rubric-able. They were using context the judge can't have, like knowledge of a recent incident or an unwritten product norm. That's worth knowing too. It tells you which failure modes belong in a human-in-the-loop stage, not inside a judge.
         </p>
     </section>
 
@@ -85,7 +85,7 @@ connections:
             Calibration is continuous.
         </p>
         <p>
-            Models update. Prompts drift. Products change. A rubric with good TPR/TNR in March will score worse in June if nobody re-checks. The validation set is not a one-time artifact &mdash; it's a living corpus. Grow it. Re-label edges. Re-run the validation any time you change the judge model, the judge prompt, or the rubric. Treat a regression in validation numbers the same as a CI failure, because the judge is no longer reliable on the thing you claimed it was reliable on.
+            Models update. Prompts drift. Products change. A rubric with good TPR/TNR in March will score worse in June if nobody re-checks. The validation set is a living corpus. Grow it. Re-label edges. Re-run the validation any time you change the judge model, the judge prompt, or the rubric. Treat a regression in validation numbers the same as a CI failure, because the judge is no longer reliable on the thing you claimed it was reliable on.
         </p>
         <p>
             Without this, you have an eval system that produces numbers with no guarantee the numbers mean what they used to mean. Worse than no eval system, because the numbers are a confidence signal that causes people to stop looking.
@@ -99,7 +99,7 @@ connections:
             This is the same shape as <a href="/the-reading-is-the-work/">the reading is the work</a>. Every part of the eval stack is downstream of humans reading outputs. The rubric is a compression of human reading. The judge is a model approximating the rubric. The validation set is humans re-grounding the approximation. Remove any of those and the whole thing starts measuring the wrong thing, confidently.
         </p>
         <p>
-            The judge is not a replacement for human reading. It's a cache. Caches need invalidation. The validation set is the invalidation signal &mdash; it tells you when the world has moved and the cache has to be rebuilt against current ground truth.
+            The judge is not a replacement for human reading. It's a cache. Caches need invalidation. The validation set is the invalidation signal. It tells you when the world has moved and the cache has to be rebuilt against current ground truth.
         </p>
     </section>
 

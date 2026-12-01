@@ -12,7 +12,7 @@ connections:
   - "Recursive mirror"
   - "Distilling style"
   - "Disassemble-recombine"
-  - "Steampunk Engineering"
+  - "Steampunk engineering"
   - "uroboro"
 firstCreated: 2026-02-22
 lastUpdated: 2026-02-22
@@ -91,7 +91,7 @@ lastUpdated: 2026-02-22
 
     <section style="margin-bottom: var(--space-xxl)">
       <p style="margin-bottom: var(--space-md)">
-        I was working on the <a href="/fun/chasm-logic/deep-bore/">Deep Bore</a> dashboard &mdash; the satirical monitoring layer over real Factorio agents &mdash; and I opened the detailed view on the Claude Code session.
+        I was working on the <a href="/fun/chasm-logic/deep-bore/">Deep Bore</a> dashboard (the satirical monitoring layer over real Factorio agents) and I opened the detailed view on the Claude Code session.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -171,7 +171,7 @@ lastUpdated: 2026-02-22
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Agent 1 &mdash; the multi-agent researcher &mdash; completed 24 tool calls in 1 minute 15 seconds. Here's the raw sequence:
+        Agent 1, the multi-agent researcher, completed 24 tool calls in 1 minute 15 seconds. Here's the raw sequence:
       </p>
 
       <div class="session-block"><span class="dim">Bash</span>    git status
@@ -260,7 +260,7 @@ lastUpdated: 2026-02-22
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        It also mapped the session lifecycle &mdash; the exact flow from player message to session lookup to Claude CLI invocation to session persistence. It identified the gap: sessions stored in RAM, lost on restart, orphaned on disk. Claude CLI keeps full conversation history in <code>~/.local/share/opencode/storage/session/</code>, but the bridge loses the mapping. The data survives. The pointer doesn't.
+        It also mapped the session lifecycle: the exact flow from player message to session lookup to Claude CLI invocation to session persistence. It identified the gap: sessions stored in RAM, lost on restart, orphaned on disk. Claude CLI keeps full conversation history in <code>~/.local/share/opencode/storage/session/</code>, but the bridge loses the mapping. The data survives. The pointer doesn't.
       </p>
 
       <div class="session-block"><strong>Session lifecycle (as mapped by Agent 2)</strong>
@@ -298,7 +298,7 @@ Player sends message &#8594; None &#8594; starts NEW session
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        After the three agents returned, the parent synthesized their findings into design decisions. This part was visible too &mdash; the reasoning exposed in the detailed view:
+        After the three agents returned, the parent synthesized their findings into design decisions. This part was visible too, the reasoning exposed in the detailed view:
       </p>
 
       <div class="session-block"><span class="dim">&#9679; Thinking&hellip;</span>
@@ -324,7 +324,7 @@ Player sends message &#8594; None &#8594; starts NEW session
   keyed by agent name, so each agent can resume where it left off.</span></div>
 
       <p style="margin-bottom: var(--space-md)">
-        Then it launched a fourth agent &mdash; a Plan agent &mdash; to validate the design against the actual codebase. That agent read 14 more files, checked the existing <code>.env</code> configuration, verified the <code>.gitignore</code> patterns, and tested the <code>claude --help</code> output to confirm flag support. At the end it recorded two decisions through uroboro:
+        Then it launched a fourth agent, a Plan agent, to validate the design against the actual codebase. That agent read 14 more files, checked the existing <code>.env</code> configuration, verified the <code>.gitignore</code> patterns, and tested the <code>claude --help</code> output to confirm flag support. At the end it recorded two decisions through uroboro:
       </p>
 
       <div class="session-block"><span class="accent">&#9679;</span> uro_decision: "Markdown files for agent profiles over JSON/TOML registry"
@@ -349,7 +349,7 @@ Player sends message &#8594; None &#8594; starts NEW session
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        There's something grounding about that. The system isn't magic. It's a coordinator that knows how to decompose "understand this codebase" into twenty grep calls, ten file reads, and five git operations &mdash; then synthesize the results into something a human can evaluate. The intelligence, to the extent the word applies, is in the decomposition and synthesis. The execution is <code>grep -r "pattern" path/</code>. It's always been <code>grep -r "pattern" path/</code>.
+        There's something grounding about that. It's a coordinator that knows how to decompose "understand this codebase" into twenty grep calls, ten file reads, and five git operations, then synthesize the results into something a human can evaluate. The intelligence, to the extent the word applies, is in the decomposition and synthesis. The execution is <code>grep -r "pattern" path/</code>. It's always been <code>grep -r "pattern" path/</code>.
       </p>
     </section>
 
@@ -363,7 +363,7 @@ Player sends message &#8594; None &#8594; starts NEW session
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        An LLM using a tool I built with a previous instance of itself &mdash; uroboro &mdash; to recall context and intent from past sessions. Loading that context alongside its own built-in systems. Then using that context to plan a feature (session persistence) whose entire purpose is preventing context loss. Recording the decisions it made about context persistence using the context persistence tool. Leaving a trail for the next instance to pick up.
+        An LLM using a tool I built with a previous instance of itself (uroboro) to recall context and intent from past sessions. Loading that context alongside its own built-in systems. Then using that context to plan a feature (session persistence) whose entire purpose is preventing context loss. Recording the decisions it made about context persistence using the context persistence tool. Leaving a trail for the next instance to pick up.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -430,27 +430,27 @@ Player sends message &#8594; None &#8594; starts NEW session
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        Sequential reasoning is not our strength. We don't think in straight lines. We think by association &mdash; bouncing between contexts, dragging connections from one problem space into another, refining a mental model through contact with adjacent problems we weren't deliberately trying to solve.
+        Sequential reasoning is not our strength. We don't think in straight lines. We think by association: bouncing between contexts, dragging connections from one problem space into another, refining a mental model through contact with adjacent problems we weren't deliberately trying to solve.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        The multiplanetary plan at 04:23 was precise. File paths, line numbers, function names, exact code for the new preamble, a verification strategy that used the Rust compiler as the test suite. It worked as a oneshot &mdash; <a href="/what-does-thinking-look-like/the-oneshot/">108 edits, 19 minutes, clean compile</a>. But that precision didn't come from studying the Rust code. It came from 14 hours of building adjacent layers.
+        The multiplanetary plan at 04:23 was precise. File paths, line numbers, function names, exact code for the new preamble, a verification strategy that used the Rust compiler as the test suite. It worked as a oneshot: <a href="/what-does-thinking-look-like/the-oneshot/">108 edits, 19 minutes, clean compile</a>. But that precision didn't come from studying the Rust code. It came from 14 hours of building adjacent layers.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Building the mod taught me how RCON commands map to Lua. Building the bridge taught me how sessions flow between the game and the CLI. Building Deep Bore taught me how telemetry propagates through the relay. Testing multi-agent at 1 AM &mdash; "Come in ground team" &mdash; taught me how <code>FACTORIO_AGENT_ID</code> routes to character entities. The Czech joke at midnight taught me nothing, but it kept me in the flow state where the adjacent learning was happening.
+        Building the mod taught me how RCON commands map to Lua. Building the bridge taught me how sessions flow between the game and the CLI. Building Deep Bore taught me how telemetry propagates through the relay. Testing multi-agent at 1 AM ("Come in ground team") taught me how <code>FACTORIO_AGENT_ID</code> routes to character entities. The Czech joke at midnight taught me nothing, but it kept me in the flow state where the adjacent learning was happening.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Each layer irrigated the same brainspace from a different angle. By 4 AM I understood the architecture well enough to write a plan that someone who can't write Rust could hand to something that can. Not because I planned to understand it that way. Because iterative work has self-reinforcing feedback loops &mdash; you build a thing, the thing teaches you about the system, the system understanding feeds the next thing you build. The mental model refines itself through contact with implementation, not through deliberate study.
+        Each layer irrigated the same brainspace from a different angle. By 4 AM I understood the architecture well enough to write a plan that someone who can't write Rust could hand to something that can. Not because I planned to understand it that way. Because iterative work has self-reinforcing feedback loops. You build a thing, the thing teaches you about the system, the system understanding feeds the next thing you build. The mental model refines itself through contact with implementation, not through deliberate study.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        A plan does not survive implementation unscathed. The multiplanetary plan mostly did &mdash; the compiler caught three CLI files the plan missed, fixed in 5 minutes. But the plan itself was already a product of implementation. It was refined by every layer that came before it. The testing sessions, the bridge debugging, the dashboard work, even the satirical framing &mdash; all of it was the same mental model being irrigated from different directions until the shape of the solution was obvious.
+        A plan does not survive implementation unscathed. The multiplanetary plan mostly did. The compiler caught three CLI files the plan missed, fixed in 5 minutes. But the plan itself was already a product of implementation. It was refined by every layer that came before it. The testing sessions, the bridge debugging, the dashboard work, even the satirical framing: all of it was the same mental model being irrigated from different directions until the shape of the solution was obvious.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        A plan is a start. The good ones are also an end &mdash; the crystallized output of enough associated work that the sequential steps finally become visible. You don't think your way to a plan. You build your way to one.
+        A plan is a start. The good ones are also an end: the crystallized output of enough associated work that the sequential steps finally become visible. You don't think your way to a plan. You build your way to one.
       </p>
     </section>
 
@@ -460,11 +460,11 @@ Player sends message &#8594; None &#8594; starts NEW session
       </h2>
 
       <p style="margin-bottom: var(--space-md)">
-        At 5:50 PM on February 21st, the first commit landed: "initial release: in-game Claude AI chat for Factorio 2.0." By 5:14 AM on the 22nd &mdash; less than 12 hours later &mdash; the last commit read "update to multiagent." In between: the mod, the MCP server, the SSE telemetry relay, the bridge, the thin-pipe rewrite, agent identity, session persistence, and this article. All of it. One day.
+        At 5:50 PM on February 21st, the first commit landed: "initial release: in-game Claude AI chat for Factorio 2.0." By 5:14 AM on the 22nd, less than 12 hours later, the last commit read "update to multiagent." In between: the mod, the MCP server, the SSE telemetry relay, the bridge, the thin-pipe rewrite, agent identity, session persistence, and this article. All of it. One day.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        Uroboro is older. The first version was a shell script that appended decisions to a markdown file, and I've been iterating on it for months. But the rest of the connective tissue &mdash; the relay, the bridge, the in-game chat, the multi-agent routing &mdash; didn't exist 24 hours before I opened that detailed view.
+        Uroboro is older. The first version was a shell script that appended decisions to a markdown file, and I've been iterating on it for months. But the rest of the connective tissue (the relay, the bridge, the in-game chat, the multi-agent routing) didn't exist 24 hours before I opened that detailed view.
       </p>
 
       <p style="margin-bottom: var(--space-md)">
@@ -480,7 +480,7 @@ Player sends message &#8594; None &#8594; starts NEW session
       </p>
 
       <p style="margin-bottom: var(--space-md)">
-        That might be the most useful thing about all of it &mdash; the human thinking and the machine thinking both. Not that either one is better. That they're legible to each other.
+        That might be the most useful thing about all of it, the human thinking and the machine thinking both. Not that either one is better. That they're legible to each other.
       </p>
     </section>
 
